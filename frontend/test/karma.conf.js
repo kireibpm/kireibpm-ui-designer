@@ -1,5 +1,41 @@
 /* globals process */
-process.env.CHROME_BIN = require('puppeteer').executablePath();
+const fs = require('fs');
+
+if (!process.env.CHROME_BIN) {
+  const chromeCandidatesByPlatform = {
+    darwin: [
+      '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+      '/Applications/Google Chrome Canary.app/Contents/MacOS/Google Chrome Canary'
+    ],
+    linux: [
+      '/usr/bin/google-chrome',
+      '/usr/bin/google-chrome-stable',
+      '/usr/bin/chromium',
+      '/usr/bin/chromium-browser'
+    ],
+    win32: [
+      'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+      'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe'
+    ]
+  };
+
+  const chromeCandidates = chromeCandidatesByPlatform[process.platform] || [];
+  for (let i = 0; i < chromeCandidates.length; i++) {
+    const chromeCandidate = chromeCandidates[i];
+    if (fs.existsSync(chromeCandidate)) {
+      process.env.CHROME_BIN = chromeCandidate;
+      break;
+    }
+  }
+}
+
+if (!process.env.CHROME_BIN) {
+  try {
+    process.env.CHROME_BIN = require('puppeteer').executablePath();
+  } catch (e) {
+    // leave CHROME_BIN unset; karma-chrome-launcher will attempt its own resolution
+  }
+}
 module.exports = function(config) {
 
   'use strict';
