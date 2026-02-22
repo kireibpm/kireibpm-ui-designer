@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="KireiBPM">
+  <circle cx="32" cy="32" r="30" fill="#ffffff"/>
+  <circle cx="32" cy="32" r="13" fill="#d03" opacity="0.95"/>
+  <path d="M24 18v28m0-14l18-14m-18 14l18 14" stroke="#0b4361" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

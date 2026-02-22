@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-label="KireiBPM logo option 3">
+  <defs>
+    <style>
+      .word { font: 700 22px Arial, sans-serif; fill: #0b4361; }
+      .tag  { font: 700 12px Arial, sans-serif; fill: #0b4361; letter-spacing: 1.6px; }
+    </style>
+  </defs>
+
+  <!-- Mark: torii-like minimal gate inside circle (Japan hint) -->
+  <g transform="translate(8,8)">
+    <circle cx="24" cy="24" r="24" fill="#0b4361"/>
+    <path d="M10 18h28" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M14 22h20" stroke="#d03" stroke-width="3" stroke-linecap="round"/>
+    <path d="M16 22v18m16-18v18" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M14 40h20" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <text x="72" y="32" class="word">KireiBPM</text>
+  <text x="72" y="52" class="tag">UI DESIGNER</text>
+</svg>
