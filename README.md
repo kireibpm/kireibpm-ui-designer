@@ -5,6 +5,21 @@
 
 Create your own pages for your Bonita application or your own project.
 
+## KireiBPM packaging notes
+
+This repository is published under the `org.kireibpm.web` Maven groupId.
+
+We intentionally keep the UI Designer artifact version aligned with the upstream UI Designer line (currently `1.19.0`) instead of resetting to `1.0.0`.
+Reason: `kireibpm-web-pages` uses the Gradle plugin `com.bonitasoft.gradle.bonita-uid`, which requires UI Designer versions >= `1.13.5` and (today) expects the runtime webapp artifact under legacy coordinates `org.bonitasoft.web:ui-designer-backend-webapp:<version>`.
+
+To stay compatible during the migration, the build installs an additional alias of the runtime webapp under the legacy coordinates.
+
+### TODO (cleanup)
+
+- Understand the role of `com.bonitasoft.gradle.bonita-uid` and whether we can replace or remove it.
+- Once the plugin no longer requires it, remove the legacy alias installation for `org.bonitasoft.web:ui-designer-backend-webapp`.
+- Then consider resetting the UI Designer runtime versioning from `1.19.0` back to `1.0.0` so all KireiBPM web artifacts share a consistent version.
+
 
 ## Quick start
 
