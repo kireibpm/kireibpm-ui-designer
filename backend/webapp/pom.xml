@@ -3,7 +3,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.bonitasoft.web</groupId>
+        <groupId>org.kireibpm.web</groupId>
         <artifactId>ui-designer-backend</artifactId>
         <version>1.19.0</version>
     </parent>
@@ -31,12 +31,12 @@
             <artifactId>ui-designer-artifact-builder</artifactId>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web</groupId>
+            <groupId>org.kireibpm.web</groupId>
             <artifactId>ui-designer-backend-contract</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web</groupId>
+            <groupId>org.kireibpm.web</groupId>
             <artifactId>ui-designer-frontend</artifactId>
             <version>${project.version}</version>
             <type>zip</type>
@@ -116,7 +116,7 @@
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>1.18.30</version>
+            <version>1.18.40</version>
             <scope>provided</scope>
         </dependency>
 
@@ -132,7 +132,7 @@
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web</groupId>
+            <groupId>org.kireibpm.web</groupId>
             <artifactId>ui-designer-backend-contract</artifactId>
             <version>${project.version}</version>
             <type>test-jar</type>
@@ -219,6 +219,27 @@
 
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <fork>true</fork>
+                    <executable>javac</executable>
+                    <annotationProcessorPaths>
+                        <path>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                            <version>1.18.40</version>
+                        </path>
+                        <path>
+                            <groupId>org.springframework.boot</groupId>
+                            <artifactId>spring-boot-configuration-processor</artifactId>
+                            <version>${spring-boot.version}</version>
+                        </path>
+                    </annotationProcessorPaths>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-resources-plugin</artifactId>
                 <configuration>
                     <propertiesEncoding>${project.build.sourceEncoding}</propertiesEncoding>
@@ -260,7 +281,7 @@
                         <configuration>
                             <artifactItems>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web</groupId>
+                                    <groupId>org.kireibpm.web</groupId>
                                     <artifactId>ui-designer-frontend</artifactId>
                                     <version>${project.version}</version>
                                     <type>zip</type>
@@ -268,6 +289,28 @@
                                     <outputDirectory>${project.build.directory}/classes/static</outputDirectory>
                                 </artifactItem>
                             </artifactItems>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-install-plugin</artifactId>
+                <version>${maven-install-plugin.version}</version>
+                <executions>
+                    <execution>
+                        <id>install-legacy-bonitasoft-coordinates</id>
+                        <phase>install</phase>
+                        <goals>
+                            <goal>install-file</goal>
+                        </goals>
+                        <configuration>
+                            <file>${project.build.directory}/${project.build.finalName}.jar</file>
+                            <groupId>org.bonitasoft.web</groupId>
+                            <artifactId>${project.artifactId}</artifactId>
+                            <version>${project.version}</version>
+                            <packaging>jar</packaging>
+                            <generatePom>true</generatePom>
                         </configuration>
                     </execution>
                 </executions>
