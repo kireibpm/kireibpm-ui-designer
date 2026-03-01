@@ -19,15 +19,15 @@
 
     <dependencies>
         <dependency>
-            <groupId>org.bonitasoft.web</groupId>
+            <groupId>org.kireibpm.web</groupId>
             <artifactId>ui-designer-artifact-builder-common</artifactId>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web</groupId>
+            <groupId>org.kireibpm.web</groupId>
             <artifactId>ui-designer-artifact-builder-model</artifactId>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web</groupId>
+            <groupId>org.kireibpm.web</groupId>
             <artifactId>ui-designer-artifact-builder</artifactId>
         </dependency>
         <dependency>
@@ -140,14 +140,14 @@
         </dependency>
 
         <dependency>
-            <groupId>org.bonitasoft.web</groupId>
+            <groupId>org.kireibpm.web</groupId>
             <artifactId>ui-designer-artifact-builder</artifactId>
             <version>${ui-designer-artifact-builder.version}</version>
             <type>test-jar</type>
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>org.bonitasoft.web</groupId>
+            <groupId>org.kireibpm.web</groupId>
             <artifactId>ui-designer-artifact-builder-model</artifactId>
             <version>${ui-designer-artifact-builder.version}</version>
             <type>test-jar</type>
@@ -295,28 +295,6 @@
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-install-plugin</artifactId>
-                <version>${maven-install-plugin.version}</version>
-                <executions>
-                    <execution>
-                        <id>install-legacy-bonitasoft-coordinates</id>
-                        <phase>install</phase>
-                        <goals>
-                            <goal>install-file</goal>
-                        </goals>
-                        <configuration>
-                            <file>${project.build.directory}/${project.build.finalName}.jar</file>
-                            <groupId>org.bonitasoft.web</groupId>
-                            <artifactId>${project.artifactId}</artifactId>
-                            <version>${project.version}</version>
-                            <packaging>jar</packaging>
-                            <generatePom>true</generatePom>
-                        </configuration>
-                    </execution>
-                </executions>
-            </plugin>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-jar-plugin</artifactId>
                 <executions>
                     <execution>
@@ -366,7 +344,7 @@
 			             <configuration>
 			               <artifactItems>
 			                 <artifactItem>
-			                   <groupId>org.bonitasoft.web</groupId>
+                               <groupId>org.kireibpm.web</groupId>
 			                   <artifactId>ui-designer-artifact-builder-generator-angularjs</artifactId>
 			                   <version>${ui-designer-artifact-builder.version}</version>
 			                   <type>jar</type>
