@@ -16,6 +16,12 @@
 
   'use strict';
 
+  try {
+    angular.module('org.kireibpm.dragAndDrop');
+  } catch (error) {
+    angular.module('org.kireibpm.dragAndDrop', ['org.bonitasoft.dragAndDrop']);
+  }
+
   angular.module('bonitasoft.designer', [
     'bonitasoft.designer.route',
     'bonitasoft.designer.preview',
@@ -34,7 +40,7 @@
     'ui.router',
     'ui.bootstrap',
     'ui.ace',
-    'org.bonitasoft.dragAndDrop',
+    'org.kireibpm.dragAndDrop',
     'gettext',
     'ngUpload',
     'ngCookies',
