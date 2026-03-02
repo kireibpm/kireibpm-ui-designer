@@ -28,7 +28,7 @@ import org.bonitasoft.web.designer.model.asset.AssetType;
 import org.bonitasoft.web.designer.model.fragment.Fragment;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.service.DefaultFragmentService;
-import org.bonitasoft.web.designer.utils.UIDesignerMockMvcBuilder;
+import org.kireibpm.web.designer.utils.UIDesignerMockMvcBuilder;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

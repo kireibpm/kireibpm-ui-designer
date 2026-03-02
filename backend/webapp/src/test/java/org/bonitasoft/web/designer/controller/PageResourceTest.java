@@ -66,7 +66,7 @@ import static org.bonitasoft.web.designer.controller.utils.HttpFile.getOriginalF
 import static org.bonitasoft.web.designer.model.asset.AssetScope.PAGE;
 import static org.bonitasoft.web.designer.model.asset.AssetType.JAVASCRIPT;
 import static org.kireibpm.web.designer.model.contract.builders.ContractBuilder.aSimpleContract;
-import static org.bonitasoft.web.designer.utils.UIDesignerMockMvcBuilder.mockServer;
+import static org.kireibpm.web.designer.utils.UIDesignerMockMvcBuilder.mockServer;
 import static org.hamcrest.CoreMatchers.notNullValue;
 import static org.mockito.ArgumentMatchers.*;
 import static org.mockito.Mockito.*;

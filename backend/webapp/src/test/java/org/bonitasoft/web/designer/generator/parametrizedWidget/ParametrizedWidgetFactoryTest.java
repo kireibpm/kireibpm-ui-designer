@@ -14,12 +14,12 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
-import org.bonitasoft.web.designer.generator.assertions.AbstractParametrizedWidgetAssert;
-import org.bonitasoft.web.designer.generator.assertions.ButtonWidgetAssert;
-import org.bonitasoft.web.designer.generator.assertions.DatePickerWidgetAssert;
-import org.bonitasoft.web.designer.generator.assertions.DateTimePickerWidgetAssert;
-import org.bonitasoft.web.designer.generator.assertions.InputWidgetAssert;
-import org.bonitasoft.web.designer.generator.assertions.TitleWidgetAssert;
+import org.kireibpm.web.designer.generator.assertions.AbstractParametrizedWidgetAssert;
+import org.kireibpm.web.designer.generator.assertions.ButtonWidgetAssert;
+import org.kireibpm.web.designer.generator.assertions.DatePickerWidgetAssert;
+import org.kireibpm.web.designer.generator.assertions.DateTimePickerWidgetAssert;
+import org.kireibpm.web.designer.generator.assertions.InputWidgetAssert;
+import org.kireibpm.web.designer.generator.assertions.TitleWidgetAssert;
 import org.bonitasoft.web.designer.generator.mapping.ContractInputDataHandler;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
