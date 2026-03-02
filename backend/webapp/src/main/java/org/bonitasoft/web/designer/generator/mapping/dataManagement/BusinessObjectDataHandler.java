@@ -15,8 +15,8 @@
 package org.bonitasoft.web.designer.generator.mapping.dataManagement;
 
 import org.bonitasoft.web.designer.generator.mapping.ContractInputDataHandler;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference;
-import org.bonitasoft.web.designer.model.contract.ContractInput;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference;
+import org.kireibpm.web.designer.model.contract.ContractInput;
 
 import java.util.ArrayList;
 import java.util.Collections;

@@ -12,11 +12,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.contract;
+package org.kireibpm.web.designer.model.contract;
 
-public interface ContractInputVisitor {
 
-    void visit(NodeContractInput contractInput);
+public enum EditMode {
 
-    void visit(LeafContractInput contractInput);
+    CREATE,EDIT
+    
 }

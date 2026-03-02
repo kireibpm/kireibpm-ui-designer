@@ -22,10 +22,10 @@ import org.bonitasoft.web.designer.generator.parametrizedWidget.Alignment;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.ButtonAction;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.TextWidget;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.TitleWidget;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference;
-import org.bonitasoft.web.designer.model.contract.Contract;
-import org.bonitasoft.web.designer.model.contract.EditMode;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference;
+import org.kireibpm.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.EditMode;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 
 import java.util.ArrayList;
 import java.util.Collections;

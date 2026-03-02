@@ -16,7 +16,7 @@ package org.bonitasoft.web.designer.generator.mapping;
 
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;
-import org.bonitasoft.web.designer.model.contract.EditMode;
+import org.kireibpm.web.designer.model.contract.EditMode;
 import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.Element;
@@ -26,8 +26,8 @@ import org.junit.jupiter.api.Test;
 import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.model.contract.builders.ContractBuilder.aContractWithDataRefAndAggregation;
-import static org.bonitasoft.web.designer.model.contract.builders.ContractBuilder.aSimpleContractWithDataRef;
+import static org.kireibpm.web.designer.model.contract.builders.ContractBuilder.aContractWithDataRefAndAggregation;
+import static org.kireibpm.web.designer.model.contract.builders.ContractBuilder.aSimpleContractWithDataRef;
 
 public class ContractToContainerMapperTest {
 

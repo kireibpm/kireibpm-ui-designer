@@ -17,9 +17,9 @@ package org.bonitasoft.web.designer.generator.mapping.dataManagement;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
 import org.bonitasoft.web.designer.generator.mapping.dataManagement.databind.BusinessObjectDeserializer;
-import org.bonitasoft.web.designer.model.contract.ContractInput;
-import org.bonitasoft.web.designer.model.contract.ContractInputContainer;
-import org.bonitasoft.web.designer.model.contract.ContractInputVisitor;
+import org.kireibpm.web.designer.model.contract.ContractInput;
+import org.kireibpm.web.designer.model.contract.ContractInputContainer;
+import org.kireibpm.web.designer.model.contract.ContractInputVisitor;
 
 import java.util.ArrayList;
 import java.util.List;

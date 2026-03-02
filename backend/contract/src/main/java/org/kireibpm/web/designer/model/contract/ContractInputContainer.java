@@ -12,40 +12,13 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.contract;
+package org.kireibpm.web.designer.model.contract;
 
-public interface ContractInput extends ContractInputContainer {
+import java.util.List;
 
-    String getName();
+public interface ContractInputContainer {
 
-    String getType();
+    List<ContractInput> getInput();
 
-    String getDescription();
-
-    EditMode getMode();
-
-    boolean isMandatory();
-
-    boolean isMultiple();
-
-    void accept(ContractInputVisitor visitor);
-
-    ContractInput getParent();
-
-    void setParent(ContractInput parentInput);
-
-    void setType(String classname);
-
-    void setDescription(String description);
-
-    void setMultiple(boolean multiple);
-
-    void setMandatory(boolean mandatory);
-
-    void setMode(EditMode mode);
-
-    boolean isReadOnly();
-
-    void setReadonly(boolean readOnly);
-
+    void addInput(ContractInput childInput);
 }

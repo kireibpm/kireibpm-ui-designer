@@ -15,7 +15,7 @@
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
 import org.bonitasoft.web.designer.generator.mapping.ContractInputDataHandler;
-import org.bonitasoft.web.designer.model.contract.ContractInput;
+import org.kireibpm.web.designer.model.contract.ContractInput;
 
 import java.io.File;
 import java.time.LocalDate;

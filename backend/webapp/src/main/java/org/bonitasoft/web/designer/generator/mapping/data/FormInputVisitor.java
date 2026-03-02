@@ -16,7 +16,7 @@
 package org.bonitasoft.web.designer.generator.mapping.data;
 
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.contract.*;
+import org.kireibpm.web.designer.model.contract.*;
 
 import java.io.File;
 import java.io.IOException;

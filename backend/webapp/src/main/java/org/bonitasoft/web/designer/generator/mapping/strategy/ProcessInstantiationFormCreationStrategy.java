@@ -26,7 +26,7 @@ import org.bonitasoft.web.designer.generator.mapping.data.FormInputData;
 import org.bonitasoft.web.designer.generator.mapping.data.FormOutputData;
 import org.bonitasoft.web.designer.generator.mapping.data.SubmitErrorsListData;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.ButtonAction;
-import org.bonitasoft.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.Contract;
 
 public class ProcessInstantiationFormCreationStrategy implements PageCreationStrategy {
 

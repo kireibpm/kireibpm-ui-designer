@@ -23,9 +23,9 @@ import org.bonitasoft.web.designer.generator.mapping.data.BusinessDataLazyRef;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.ParametrizedDataManagementWidgetFactory;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.TableWidget;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.WidgetContainer;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference;
-import org.bonitasoft.web.designer.model.contract.ContractInput;
-import org.bonitasoft.web.designer.model.contract.LeafContractInput;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference;
+import org.kireibpm.web.designer.model.contract.ContractInput;
+import org.kireibpm.web.designer.model.contract.LeafContractInput;
 
 import java.util.ArrayList;
 import java.util.Collections;

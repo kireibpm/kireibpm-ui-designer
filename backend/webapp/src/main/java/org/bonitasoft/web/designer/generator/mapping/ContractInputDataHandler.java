@@ -16,12 +16,12 @@ package org.bonitasoft.web.designer.generator.mapping;
 
 import org.bonitasoft.web.designer.generator.mapping.data.FormInputData;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.ParametrizedWidgetFactory;
-import org.bonitasoft.web.designer.model.contract.AbstractContractInput;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.LoadingType;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.RelationType;
-import org.bonitasoft.web.designer.model.contract.ContractInput;
-import org.bonitasoft.web.designer.model.contract.EditMode;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.AbstractContractInput;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;
+import org.kireibpm.web.designer.model.contract.ContractInput;
+import org.kireibpm.web.designer.model.contract.EditMode;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 
 import java.io.File;
 import java.util.ArrayList;

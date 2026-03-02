@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.mapping.data;
 
-import org.bonitasoft.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.Contract;
 import org.bonitasoft.web.designer.model.data.Data;
 import org.bonitasoft.web.designer.model.page.PageData;
 

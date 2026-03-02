@@ -12,16 +12,16 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.contract.databind;
+package org.kireibpm.web.designer.model.contract.databind;
 
 import com.fasterxml.jackson.core.JsonFactory;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.LoadingType;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.RelationType;
-import org.bonitasoft.web.designer.model.contract.Contract;
-import org.bonitasoft.web.designer.model.contract.EditMode;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;
+import org.kireibpm.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.EditMode;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 import org.junit.jupiter.api.Test;
 
 import java.time.LocalDate;
@@ -32,8 +32,8 @@ import java.util.Date;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.tuple;
-import static org.bonitasoft.web.designer.model.contract.builders.ContractBuilder.*;
-import static org.bonitasoft.web.designer.model.contract.builders.ContractInputBuilder.aContractInput;
+import static org.kireibpm.web.designer.model.contract.builders.ContractBuilder.*;
+import static org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder.aContractInput;
 
 public class ContractDeserializerTest {
 

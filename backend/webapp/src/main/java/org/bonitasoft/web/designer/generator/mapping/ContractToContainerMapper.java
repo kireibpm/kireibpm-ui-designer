@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.mapping;
 
-import org.bonitasoft.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.Contract;
 import org.bonitasoft.web.designer.model.page.Container;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;

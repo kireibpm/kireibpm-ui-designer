@@ -15,9 +15,9 @@
 package org.bonitasoft.web.designer.generator.mapping.dataManagement;
 
 import org.bonitasoft.web.designer.model.ElementContainer;
-import org.bonitasoft.web.designer.model.contract.ContractInputVisitor;
-import org.bonitasoft.web.designer.model.contract.LeafContractInput;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.ContractInputVisitor;
+import org.kireibpm.web.designer.model.contract.LeafContractInput;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 import org.bonitasoft.web.designer.model.page.Container;
 
 import java.util.Collections;

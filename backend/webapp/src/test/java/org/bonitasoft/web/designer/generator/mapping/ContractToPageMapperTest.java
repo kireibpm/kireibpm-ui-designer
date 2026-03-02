@@ -19,8 +19,8 @@ import org.bonitasoft.web.designer.generator.mapping.data.BusinessQueryDataFacto
 import org.bonitasoft.web.designer.generator.parametrizedWidget.*;
 import org.bonitasoft.web.designer.model.JacksonJsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.contract.Contract;
-import org.bonitasoft.web.designer.model.contract.EditMode;
+import org.kireibpm.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.EditMode;
 import org.bonitasoft.web.designer.model.page.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -32,7 +32,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.entry;
 import static org.bonitasoft.web.designer.builder.PropertyValueBuilder.*;
 import static org.bonitasoft.web.designer.builder.VariableBuilder.*;
-import static org.bonitasoft.web.designer.model.contract.builders.ContractBuilder.*;
+import static org.kireibpm.web.designer.model.contract.builders.ContractBuilder.*;
 
 @ExtendWith(MockitoExtension.class)
 public class ContractToPageMapperTest {

@@ -21,21 +21,21 @@ import org.bonitasoft.web.designer.generator.assertions.DateTimePickerWidgetAsse
 import org.bonitasoft.web.designer.generator.assertions.InputWidgetAssert;
 import org.bonitasoft.web.designer.generator.assertions.TitleWidgetAssert;
 import org.bonitasoft.web.designer.generator.mapping.ContractInputDataHandler;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.LoadingType;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.RelationType;
-import org.bonitasoft.web.designer.model.contract.ContractInput;
-import org.bonitasoft.web.designer.model.contract.DataReference;
-import org.bonitasoft.web.designer.model.contract.EditMode;
-import org.bonitasoft.web.designer.model.contract.LeafContractInput;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;
+import org.kireibpm.web.designer.model.contract.ContractInput;
+import org.kireibpm.web.designer.model.contract.DataReference;
+import org.kireibpm.web.designer.model.contract.EditMode;
+import org.kireibpm.web.designer.model.contract.LeafContractInput;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 import org.bonitasoft.web.designer.model.page.PropertyValue;
 import org.junit.jupiter.api.Test;
 
 import java.time.LocalDate;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.model.contract.builders.ContractInputBuilder.*;
+import static org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder.*;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;

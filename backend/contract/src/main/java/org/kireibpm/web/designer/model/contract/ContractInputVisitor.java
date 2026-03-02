@@ -12,13 +12,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.contract;
+package org.kireibpm.web.designer.model.contract;
 
-import java.util.List;
+public interface ContractInputVisitor {
 
-public interface ContractInputContainer {
+    void visit(NodeContractInput contractInput);
 
-    List<ContractInput> getInput();
-
-    void addInput(ContractInput childInput);
+    void visit(LeafContractInput contractInput);
 }

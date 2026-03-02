@@ -12,25 +12,41 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.model.contract;
+package org.kireibpm.web.designer.model.contract;
 
-import java.util.Collections;
+import java.util.ArrayList;
 import java.util.List;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 
-public class LeafContractInput extends AbstractContractInput {
+public class NodeContractInput extends AbstractContractInput {
 
-    private String type;
+    private List<ContractInput> children = new ArrayList<>();
 
-    public LeafContractInput(String name, Class<?> type) {
+    public NodeContractInput(String name) {
         super(name);
-        this.type = type.getName();
+    }
+
+    @Override
+    public BusinessDataReference getDataReference() {
+        return (BusinessDataReference) super.getDataReference();
     }
 
     @Override
     public String getType() {
-        return type;
+        return NodeContractInput.class.getName();
+    }
+
+    @Override
+    public List<ContractInput> getInput() {
+        return children;
+    }
+
+    @Override
+    @JsonIgnore
+    public void addInput(ContractInput input) {
+        input.setParent(this);
+        children.add(input);
     }
 
     @JsonIgnore
@@ -40,18 +56,8 @@ public class LeafContractInput extends AbstractContractInput {
     }
 
     @Override
-    public List<ContractInput> getInput() {
-        return Collections.emptyList();
-    }
-
-    @Override
-    public void addInput(ContractInput childInput) {
-        throw new IllegalStateException("Cannot add a child input to a leaf input.");
-    }
-
-    @Override
     public void setType(String classname) {
-        type = classname;
+        throw new UnsupportedOperationException();
     }
 
 }

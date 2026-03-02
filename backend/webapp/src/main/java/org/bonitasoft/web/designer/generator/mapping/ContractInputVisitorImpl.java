@@ -16,10 +16,10 @@ package org.bonitasoft.web.designer.generator.mapping;
 
 
 import org.bonitasoft.web.designer.model.ElementContainer;
-import org.bonitasoft.web.designer.model.contract.ContractInput;
-import org.bonitasoft.web.designer.model.contract.ContractInputVisitor;
-import org.bonitasoft.web.designer.model.contract.LeafContractInput;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.ContractInput;
+import org.kireibpm.web.designer.model.contract.ContractInputVisitor;
+import org.kireibpm.web.designer.model.contract.LeafContractInput;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 
 import java.util.Collections;
 import java.util.List;

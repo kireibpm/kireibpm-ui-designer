@@ -16,15 +16,15 @@
 package org.bonitasoft.web.designer.generator.mapping;
 
 import org.bonitasoft.web.designer.generator.mapping.data.FormOutputVisitor;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.LoadingType;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.RelationType;
-import org.bonitasoft.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;
+import org.kireibpm.web.designer.model.contract.Contract;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.model.contract.builders.ContractBuilder.aContract;
-import static org.bonitasoft.web.designer.model.contract.builders.ContractInputBuilder.*;
+import static org.kireibpm.web.designer.model.contract.builders.ContractBuilder.aContract;
+import static org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder.*;
 
 public class FormOutputVisitorTest {
 

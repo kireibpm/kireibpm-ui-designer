@@ -22,11 +22,11 @@ import org.bonitasoft.web.designer.model.page.Element;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.ParameterConstants;
 import org.bonitasoft.web.designer.model.JacksonJsonHandler;
-import org.bonitasoft.web.designer.model.contract.EditMode;
-import org.bonitasoft.web.designer.model.contract.LeafContractInput;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
-import org.bonitasoft.web.designer.model.contract.builders.ContractBuilder;
-import org.bonitasoft.web.designer.model.contract.builders.ContractInputBuilder;
+import org.kireibpm.web.designer.model.contract.EditMode;
+import org.kireibpm.web.designer.model.contract.LeafContractInput;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.builders.ContractBuilder;
+import org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

@@ -19,7 +19,7 @@ import org.bonitasoft.web.designer.generator.mapping.strategy.CaseOverviewPageCr
 import org.bonitasoft.web.designer.generator.mapping.strategy.ProcessInstantiationFormCreationStrategy;
 import org.bonitasoft.web.designer.generator.mapping.strategy.TaskFormCreationStrategy;
 import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.Contract;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;

@@ -20,11 +20,11 @@ import org.bonitasoft.web.designer.generator.widgets.PbDatePicker;
 import org.bonitasoft.web.designer.generator.widgets.PbDateTimePicker;
 import org.bonitasoft.web.designer.generator.widgets.PbInput;
 import org.bonitasoft.web.designer.generator.widgets.PbUpload;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference;
-import org.bonitasoft.web.designer.model.contract.ContractInput;
-import org.bonitasoft.web.designer.model.contract.EditMode;
-import org.bonitasoft.web.designer.model.contract.LeafContractInput;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference;
+import org.kireibpm.web.designer.model.contract.ContractInput;
+import org.kireibpm.web.designer.model.contract.EditMode;
+import org.kireibpm.web.designer.model.contract.LeafContractInput;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 
 import java.util.Objects;
 

@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.mapping.dataManagement;
 
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 
 public class NodeBusinessObjectInput extends NodeContractInput {
 

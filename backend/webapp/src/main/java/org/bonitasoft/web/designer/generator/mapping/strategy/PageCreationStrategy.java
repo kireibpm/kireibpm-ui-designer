@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.mapping.strategy;
 
-import org.bonitasoft.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.Contract;
 import org.bonitasoft.web.designer.model.page.Page;
 
 public interface PageCreationStrategy {
