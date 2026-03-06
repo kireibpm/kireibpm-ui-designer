@@ -15,8 +15,8 @@
 package org.bonitasoft.web.designer.config;
 
 
-import static org.bonitasoft.web.designer.controller.preview.PreservingCookiePathProxyServlet.P_PORTAL_PASSWORD;
-import static org.bonitasoft.web.designer.controller.preview.PreservingCookiePathProxyServlet.P_PORTAL_USER;
+import static org.kireibpm.web.designer.controller.preview.PreservingCookiePathProxyServlet.P_PORTAL_PASSWORD;
+import static org.kireibpm.web.designer.controller.preview.PreservingCookiePathProxyServlet.P_PORTAL_USER;
 
 import java.nio.charset.StandardCharsets;
 import java.util.List;
@@ -24,7 +24,7 @@ import java.util.Optional;
 
 import org.apache.commons.lang3.StringUtils;
 import org.bonitasoft.web.angularjs.GeneratorProperties;
-import org.bonitasoft.web.designer.controller.preview.PreservingCookiePathProxyServlet;
+import org.kireibpm.web.designer.controller.preview.PreservingCookiePathProxyServlet;
 import org.mitre.dsmiley.httpproxy.ProxyServlet;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.web.servlet.ServletRegistrationBean;
