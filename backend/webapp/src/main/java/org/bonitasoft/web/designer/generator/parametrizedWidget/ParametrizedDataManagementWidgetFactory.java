@@ -14,6 +14,8 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;
+
 import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
 import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObjectDataHandler;
 import org.bonitasoft.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;

@@ -14,6 +14,8 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;
+
 import org.kireibpm.web.designer.generator.parametrizedWidget.Valuable;
 
 import org.bonitasoft.web.designer.generator.mapping.ContractInputDataHandler;
