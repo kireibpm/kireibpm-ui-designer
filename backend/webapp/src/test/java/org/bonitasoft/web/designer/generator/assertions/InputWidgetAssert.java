@@ -15,7 +15,7 @@
 package org.kireibpm.web.designer.generator.assertions;
 
 import org.assertj.core.api.AbstractAssert;
-import org.bonitasoft.web.designer.generator.parametrizedWidget.InputWidget;
+import org.kireibpm.web.designer.generator.parametrizedWidget.InputWidget;
 
 import static java.lang.String.format;
 

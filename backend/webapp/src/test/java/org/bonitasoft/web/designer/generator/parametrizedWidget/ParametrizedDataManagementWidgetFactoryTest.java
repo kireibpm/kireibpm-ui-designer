@@ -19,6 +19,8 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.ParametrizedDataMa
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.DatePickerWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.InputWidget;
+
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
 
 import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
