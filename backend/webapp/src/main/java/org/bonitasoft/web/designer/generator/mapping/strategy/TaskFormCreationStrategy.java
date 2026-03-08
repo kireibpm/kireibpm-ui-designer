@@ -21,7 +21,7 @@ import org.bonitasoft.web.designer.generator.mapping.data.*;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonAction;
 import org.kireibpm.web.designer.generator.parametrizedWidget.TextWidget;
-import org.bonitasoft.web.designer.generator.parametrizedWidget.TitleWidget;
+import org.kireibpm.web.designer.generator.parametrizedWidget.TitleWidget;
 import org.kireibpm.web.designer.generator.mapping.FormScope;
 import org.kireibpm.web.designer.generator.mapping.strategy.PageCreationStrategy;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
