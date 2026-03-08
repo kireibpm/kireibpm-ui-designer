@@ -20,6 +20,7 @@ import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.Element;
 import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessDataLazyRef;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObjectDataHandler;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.WidgetDescription;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParametrizedDataManagementWidgetFactory;
 import org.kireibpm.web.designer.generator.parametrizedWidget.TableWidget;
