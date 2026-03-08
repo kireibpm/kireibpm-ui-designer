@@ -22,7 +22,7 @@ import org.bonitasoft.web.designer.model.page.Container;
 
 import java.util.Collections;
 
-import static org.bonitasoft.web.designer.generator.mapping.dataManagement.WidgetDescription.BUSINESS_OBJECT_CONTAINER;
+import static org.kireibpm.web.designer.generator.mapping.dataManagement.WidgetDescription.BUSINESS_OBJECT_CONTAINER;
 
 public class BusinessObjectVisitorImpl implements ContractInputVisitor {
 

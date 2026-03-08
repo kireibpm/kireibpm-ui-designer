@@ -16,6 +16,7 @@
 package org.bonitasoft.web.designer.generator.mapping.dataManagement;
 
 import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.WidgetDescription;
 import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;

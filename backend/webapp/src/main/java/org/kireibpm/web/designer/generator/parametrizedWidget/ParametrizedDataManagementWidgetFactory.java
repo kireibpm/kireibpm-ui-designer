@@ -25,7 +25,7 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;
 import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
 import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObjectDataHandler;
 import org.bonitasoft.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
-import org.bonitasoft.web.designer.generator.mapping.dataManagement.WidgetDescription;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.WidgetDescription;
 import org.kireibpm.web.designer.generator.parametrizedWidget.InputType;
 import org.kireibpm.web.designer.model.contract.ContractInput;
 import org.bonitasoft.web.designer.model.page.Container;
