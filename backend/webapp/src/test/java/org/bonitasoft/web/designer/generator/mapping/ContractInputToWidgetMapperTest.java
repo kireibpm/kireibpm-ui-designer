@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.mapping;
 
-import org.bonitasoft.web.designer.generator.parametrizedWidget.ButtonAction;
+import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonAction;
 import org.bonitasoft.web.designer.generator.widgets.PbInput;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;
