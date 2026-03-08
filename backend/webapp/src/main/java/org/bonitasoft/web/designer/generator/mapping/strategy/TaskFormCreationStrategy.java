@@ -22,6 +22,7 @@ import org.bonitasoft.web.designer.generator.parametrizedWidget.Alignment;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.ButtonAction;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.TextWidget;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.TitleWidget;
+import org.kireibpm.web.designer.generator.mapping.strategy.PageCreationStrategy;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
 import org.kireibpm.web.designer.model.contract.Contract;
 import org.kireibpm.web.designer.model.contract.EditMode;
