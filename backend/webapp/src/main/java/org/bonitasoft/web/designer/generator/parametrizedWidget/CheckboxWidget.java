@@ -14,6 +14,8 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.Valuable;
+
 @Widget
 public class CheckboxWidget extends LabelParametrizedWidget implements Valuable {
 

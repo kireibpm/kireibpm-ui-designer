@@ -31,7 +31,7 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.Labeled;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.ParameterConstants;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.ParametrizedWidgetFactory;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.TextWidget;
-import org.bonitasoft.web.designer.generator.parametrizedWidget.Valuable;
+import org.kireibpm.web.designer.generator.parametrizedWidget.Valuable;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.ParameterType;
 import org.kireibpm.web.designer.model.contract.ContractInput;

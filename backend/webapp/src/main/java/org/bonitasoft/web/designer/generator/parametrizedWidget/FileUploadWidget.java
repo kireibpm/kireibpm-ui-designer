@@ -14,6 +14,8 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.Valuable;
+
 import org.kireibpm.web.designer.generator.parametrizedWidget.LabelPosition;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Labeled;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Requirable;
