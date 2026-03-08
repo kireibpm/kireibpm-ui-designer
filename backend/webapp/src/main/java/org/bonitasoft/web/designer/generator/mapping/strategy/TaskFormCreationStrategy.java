@@ -18,6 +18,7 @@ import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.page.*;
 import org.bonitasoft.web.designer.generator.mapping.*;
 import org.bonitasoft.web.designer.generator.mapping.data.*;
+import org.kireibpm.web.designer.generator.mapping.data.BusinessData;
 import org.kireibpm.web.designer.generator.mapping.data.ContextData;
 import org.kireibpm.web.designer.generator.mapping.data.TaskData;
 import org.kireibpm.web.designer.generator.mapping.data.TaskIdData;
