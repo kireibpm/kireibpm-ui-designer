@@ -21,6 +21,7 @@ import org.bonitasoft.web.designer.generator.mapping.data.*;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessData;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessDataLazyRef;
 import org.kireibpm.web.designer.generator.mapping.data.ContextData;
+import org.kireibpm.web.designer.generator.mapping.data.FormOutputData;
 import org.kireibpm.web.designer.generator.mapping.data.TaskData;
 import org.kireibpm.web.designer.generator.mapping.data.TaskIdData;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;

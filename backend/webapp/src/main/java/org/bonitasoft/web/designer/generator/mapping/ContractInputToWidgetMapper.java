@@ -20,7 +20,7 @@ import java.util.Collections;
 import java.util.List;
 
 import org.bonitasoft.web.designer.generator.mapping.data.FormInputVisitor;
-import org.bonitasoft.web.designer.generator.mapping.data.FormOutputData;
+import org.kireibpm.web.designer.generator.mapping.data.FormOutputData;
 import org.bonitasoft.web.designer.generator.mapping.data.SubmitErrorsListData;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonAction;
