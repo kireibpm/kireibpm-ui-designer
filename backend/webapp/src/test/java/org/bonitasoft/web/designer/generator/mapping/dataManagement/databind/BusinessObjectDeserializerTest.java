@@ -19,6 +19,7 @@ import com.fasterxml.jackson.core.JsonFactory;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObject;
 import org.bonitasoft.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.databind.BusinessObjectDeserializer;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
