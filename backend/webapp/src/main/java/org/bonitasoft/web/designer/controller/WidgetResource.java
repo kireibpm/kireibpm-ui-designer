@@ -27,7 +27,7 @@ import org.bonitasoft.web.designer.common.repository.exception.NotAllowedExcepti
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.bonitasoft.web.designer.config.WorkspaceProperties;
-import org.bonitasoft.web.designer.controller.utils.HttpFile;
+import org.kireibpm.web.designer.controller.utils.HttpFile;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonViewLight;
 import org.bonitasoft.web.designer.model.widget.Property;

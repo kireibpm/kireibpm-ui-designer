@@ -14,6 +14,7 @@
  */
 package org.bonitasoft.web.designer.controller.utils;
 
+import org.kireibpm.web.designer.controller.utils.HttpFile;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;

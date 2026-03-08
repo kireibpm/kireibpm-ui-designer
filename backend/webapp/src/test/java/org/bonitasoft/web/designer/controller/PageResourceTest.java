@@ -62,7 +62,7 @@ import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
 import static org.bonitasoft.web.designer.builder.PageWithFragmentBuilder.aPageWithFragmentElement;
 import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.DECREMENT;
 import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.INCREMENT;
-import static org.bonitasoft.web.designer.controller.utils.HttpFile.getOriginalFilename;
+import static org.kireibpm.web.designer.controller.utils.HttpFile.getOriginalFilename;
 import static org.bonitasoft.web.designer.model.asset.AssetScope.PAGE;
 import static org.bonitasoft.web.designer.model.asset.AssetType.JAVASCRIPT;
 import static org.kireibpm.web.designer.model.contract.builders.ContractBuilder.aSimpleContract;

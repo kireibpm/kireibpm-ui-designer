@@ -23,7 +23,7 @@ import org.bonitasoft.web.designer.common.repository.exception.RepositoryExcepti
 import org.bonitasoft.web.designer.controller.asset.AssetService;
 import org.bonitasoft.web.designer.controller.asset.AssetService.OrderType;
 import org.bonitasoft.web.designer.controller.importer.ServerImportException;
-import org.bonitasoft.web.designer.controller.utils.HttpFile;
+import org.kireibpm.web.designer.controller.utils.HttpFile;
 import org.bonitasoft.web.designer.service.AssetableArtifactService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -44,7 +44,7 @@ import static java.util.Optional.ofNullable;
 import static org.bonitasoft.web.designer.config.WebSocketConfig.PREVIEWABLE_UPDATE;
 import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.DECREMENT;
 import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.INCREMENT;
-import static org.bonitasoft.web.designer.controller.utils.HttpFile.getOriginalFilename;
+import static org.kireibpm.web.designer.controller.utils.HttpFile.getOriginalFilename;
 
 public abstract class AssetResource<T extends Identifiable & Assetable, S extends AssetableArtifactService<T>> {
 

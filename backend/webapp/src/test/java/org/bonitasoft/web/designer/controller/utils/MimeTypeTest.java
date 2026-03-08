@@ -14,6 +14,7 @@
  */
 package org.bonitasoft.web.designer.controller.utils;
 
+import org.kireibpm.web.designer.controller.utils.MimeType;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
