@@ -14,6 +14,8 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;
+
 import java.util.Objects;
 
 @Widget

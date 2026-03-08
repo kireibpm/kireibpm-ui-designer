@@ -14,6 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;
 
 @Widget
 public class TextWidget extends LabelParametrizedWidget {

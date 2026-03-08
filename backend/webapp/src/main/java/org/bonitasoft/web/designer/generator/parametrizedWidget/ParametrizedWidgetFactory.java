@@ -20,6 +20,7 @@ import org.bonitasoft.web.designer.generator.widgets.PbDatePicker;
 import org.bonitasoft.web.designer.generator.widgets.PbDateTimePicker;
 import org.bonitasoft.web.designer.generator.widgets.PbInput;
 import org.bonitasoft.web.designer.generator.widgets.PbUpload;
+import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonAction;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
 import org.kireibpm.web.designer.model.contract.ContractInput;
