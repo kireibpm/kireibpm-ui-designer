@@ -12,7 +12,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.generator.parametrizedWidget;
+package org.kireibpm.web.designer.generator.parametrizedWidget;
+
+import org.bonitasoft.web.designer.generator.parametrizedWidget.AbstractParametrizedWidget;
+import org.bonitasoft.web.designer.generator.parametrizedWidget.Widget;
+import org.bonitasoft.web.designer.generator.parametrizedWidget.WidgetProperty;
 
 import org.bonitasoft.web.designer.model.ParameterType;
 import org.bonitasoft.web.designer.model.page.PropertyValue;
