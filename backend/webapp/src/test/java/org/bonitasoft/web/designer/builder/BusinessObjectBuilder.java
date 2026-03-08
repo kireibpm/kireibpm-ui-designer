@@ -23,8 +23,8 @@ import static org.kireibpm.web.designer.model.contract.builders.ContractInputBui
 import static org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder.aOffsetDateTimeContractInput;
 import static org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder.aStringContractInput;
 
-import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObject;
-import org.bonitasoft.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObject;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
 import org.kireibpm.web.designer.model.contract.ContractInput;
 import org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder;
 

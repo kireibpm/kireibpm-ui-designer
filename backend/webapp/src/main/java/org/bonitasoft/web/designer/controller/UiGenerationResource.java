@@ -16,8 +16,8 @@
 package org.bonitasoft.web.designer.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObject;
-import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObjectContainer;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObject;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObjectContainer;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.DataManagementGenerator;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.springframework.web.bind.annotation.PostMapping;

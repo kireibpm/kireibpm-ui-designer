@@ -25,7 +25,7 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.AbstractParametriz
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
 
 import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
-import org.bonitasoft.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
 import org.kireibpm.web.designer.model.contract.LeafContractInput;
 import org.bonitasoft.web.designer.model.page.Container;
 import org.junit.jupiter.api.BeforeEach;

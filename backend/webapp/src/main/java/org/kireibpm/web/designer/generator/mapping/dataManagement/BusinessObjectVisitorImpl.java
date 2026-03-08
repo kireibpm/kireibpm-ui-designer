@@ -14,8 +14,8 @@
  */
 package org.kireibpm.web.designer.generator.mapping.dataManagement;
 
-import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessDataToWidgetMapper;
-import org.bonitasoft.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessDataToWidgetMapper;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
 import org.bonitasoft.web.designer.model.ElementContainer;
 import org.kireibpm.web.designer.model.contract.ContractInputVisitor;
 import org.kireibpm.web.designer.model.contract.LeafContractInput;
