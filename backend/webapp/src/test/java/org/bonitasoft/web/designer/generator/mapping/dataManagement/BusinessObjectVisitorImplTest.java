@@ -30,7 +30,7 @@ import java.util.Arrays;
 import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.generator.parametrizedWidget.ParameterConstants.*;
+import static org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants.*;
 import static org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder.aContractInput;
 
 public class BusinessObjectVisitorImplTest {

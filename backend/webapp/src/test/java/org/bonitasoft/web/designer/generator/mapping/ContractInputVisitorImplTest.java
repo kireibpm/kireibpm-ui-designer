@@ -20,7 +20,7 @@ import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.Element;
 import org.bonitasoft.web.designer.model.page.Page;
-import org.bonitasoft.web.designer.generator.parametrizedWidget.ParameterConstants;
+import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
 import org.bonitasoft.web.designer.model.JacksonJsonHandler;
 import org.kireibpm.web.designer.model.contract.EditMode;
 import org.kireibpm.web.designer.model.contract.LeafContractInput;

@@ -28,7 +28,7 @@ import org.bonitasoft.web.designer.generator.parametrizedWidget.ButtonWidget;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.FileUploadWidget;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.FileViewerWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Labeled;
-import org.bonitasoft.web.designer.generator.parametrizedWidget.ParameterConstants;
+import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.ParametrizedWidgetFactory;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.TextWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Valuable;
