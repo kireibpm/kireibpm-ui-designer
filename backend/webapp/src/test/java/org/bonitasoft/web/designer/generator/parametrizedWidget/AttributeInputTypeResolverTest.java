@@ -14,6 +14,8 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.InputTypeResolver;
+
 import org.kireibpm.web.designer.model.contract.ContractInput;
 import org.kireibpm.web.designer.model.contract.LeafContractInput;
 import org.junit.jupiter.api.BeforeEach;
@@ -26,7 +28,7 @@ import java.time.OffsetDateTime;
 import java.util.Date;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.generator.parametrizedWidget.InputTypeResolver.InputType.*;
+import static org.kireibpm.web.designer.generator.parametrizedWidget.InputTypeResolver.InputType.*;
 
 public class AttributeInputTypeResolverTest {
 
