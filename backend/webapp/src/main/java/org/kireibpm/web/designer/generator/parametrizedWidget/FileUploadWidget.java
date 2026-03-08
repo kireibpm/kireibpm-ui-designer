@@ -114,7 +114,7 @@ public class FileUploadWidget extends LabelParametrizedWidget implements Valuabl
     /**
      * For test purpose
      */
-    public Optional<String> getRequiredExpression() {
+    protected Optional<String> getRequiredExpression() {
         return requiredExpression;
     }
 

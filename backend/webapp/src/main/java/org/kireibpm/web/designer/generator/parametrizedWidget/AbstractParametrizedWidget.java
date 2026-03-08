@@ -108,7 +108,7 @@ public abstract class AbstractParametrizedWidget implements ParametrizedWidget {
         return component;
     }
 
-    public Map<String, PropertyValue> toPropertyValues() {
+    protected Map<String, PropertyValue> toPropertyValues() {
         var values = toMap().entrySet()
                 .stream()
                 .collect(Collectors.toMap(this::getEntryKey, this::createPropertyValue));
