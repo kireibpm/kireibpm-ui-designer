@@ -18,6 +18,7 @@ import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.page.*;
 import org.bonitasoft.web.designer.generator.mapping.*;
 import org.bonitasoft.web.designer.generator.mapping.data.*;
+import org.kireibpm.web.designer.generator.mapping.data.ContextData;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonAction;
 import org.kireibpm.web.designer.generator.parametrizedWidget.TextWidget;
