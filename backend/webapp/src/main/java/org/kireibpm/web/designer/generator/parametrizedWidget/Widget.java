@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.generator.parametrizedWidget;
+package org.kireibpm.web.designer.generator.parametrizedWidget;
 
 
 import java.lang.annotation.Retention;
