@@ -15,7 +15,7 @@
 
 package org.bonitasoft.web.designer.generator.mapping;
 
-import org.bonitasoft.web.designer.generator.mapping.data.FormOutputVisitor;
+import org.kireibpm.web.designer.generator.mapping.data.FormOutputVisitor;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;
