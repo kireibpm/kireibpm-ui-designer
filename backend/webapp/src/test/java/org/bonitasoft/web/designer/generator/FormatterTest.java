@@ -3,7 +3,7 @@ package org.bonitasoft.web.designer.generator;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.generator.Formatter.toDisplayName;
+import static org.kireibpm.web.designer.generator.Formatter.toDisplayName;
 
 public class FormatterTest {
 

@@ -1,4 +1,4 @@
-package org.bonitasoft.web.designer.generator;
+package org.kireibpm.web.designer.generator;
 
 import static java.lang.String.join;
 import static org.apache.commons.lang3.StringUtils.capitalize;

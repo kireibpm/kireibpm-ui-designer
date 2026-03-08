@@ -22,7 +22,7 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
-import static org.bonitasoft.web.designer.generator.Formatter.toDisplayName;
+import static org.kireibpm.web.designer.generator.Formatter.toDisplayName;
 import static org.bonitasoft.web.designer.model.ParameterType.EXPRESSION;
 
 @Widget

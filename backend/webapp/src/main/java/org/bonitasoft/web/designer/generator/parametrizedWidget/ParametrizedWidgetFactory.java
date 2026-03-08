@@ -28,7 +28,7 @@ import org.kireibpm.web.designer.model.contract.NodeContractInput;
 
 import java.util.Objects;
 
-import static org.bonitasoft.web.designer.generator.Formatter.toDisplayName;
+import static org.kireibpm.web.designer.generator.Formatter.toDisplayName;
 
 public class ParametrizedWidgetFactory {
 
