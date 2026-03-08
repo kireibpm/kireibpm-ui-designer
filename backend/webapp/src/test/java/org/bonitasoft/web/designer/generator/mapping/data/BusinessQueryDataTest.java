@@ -14,6 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.mapping.data;
 
+import org.kireibpm.web.designer.generator.mapping.data.BusinessQueryData;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;

@@ -18,7 +18,7 @@ import org.springframework.context.annotation.EnableAspectJAutoProxy;
 import lombok.extern.slf4j.Slf4j;
 
 @Slf4j
-@SpringBootApplication
+@SpringBootApplication(scanBasePackages = { "org.bonitasoft.web.designer", "org.kireibpm.web.designer" })
 @EnableConfigurationProperties({UiDesignerProperties.class, WorkspaceUidProperties.class, WorkspaceProperties.class})
 @EnableAspectJAutoProxy(proxyTargetClass = true)
 public class Main {

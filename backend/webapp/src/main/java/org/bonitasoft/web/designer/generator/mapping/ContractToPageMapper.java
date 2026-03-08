@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.mapping;
 
-import org.bonitasoft.web.designer.generator.mapping.data.BusinessQueryDataFactory;
+import org.kireibpm.web.designer.generator.mapping.data.BusinessQueryDataFactory;
 import org.bonitasoft.web.designer.generator.mapping.strategy.CaseOverviewPageCreationStrategy;
 import org.bonitasoft.web.designer.generator.mapping.strategy.ProcessInstantiationFormCreationStrategy;
 import org.bonitasoft.web.designer.generator.mapping.strategy.TaskFormCreationStrategy;
