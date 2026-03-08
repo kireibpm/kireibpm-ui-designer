@@ -16,7 +16,7 @@ package org.kireibpm.web.designer.generator.parametrizedWidget;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.InputWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Widget;
-import org.bonitasoft.web.designer.generator.parametrizedWidget.WidgetProperty;
+import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetProperty;
 
 @Widget
 public class DatePickerWidget extends InputWidget {
