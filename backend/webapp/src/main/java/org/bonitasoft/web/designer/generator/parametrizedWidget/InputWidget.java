@@ -15,6 +15,7 @@
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.LabelPosition;
+import org.kireibpm.web.designer.generator.parametrizedWidget.InputType;
 
 @Widget
 public class InputWidget extends LabelParametrizedWidget implements Labeled, Valuable, Requirable {
