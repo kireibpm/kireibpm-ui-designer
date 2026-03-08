@@ -14,6 +14,8 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.LinkWidget;
+
 import org.kireibpm.web.designer.generator.parametrizedWidget.TitleWidget;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.FileUploadWidget;
