@@ -12,13 +12,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.generator.mapping.strategy;
+package org.kireibpm.web.designer.generator.mapping.strategy;
 
 import org.bonitasoft.web.designer.model.page.Container;
 import org.bonitasoft.web.designer.model.page.Form;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.generator.mapping.ContractToContainerMapper;
-import org.kireibpm.web.designer.generator.mapping.strategy.PageCreationStrategy;
 import org.kireibpm.web.designer.model.contract.Contract;
 
 import java.util.ArrayList;
