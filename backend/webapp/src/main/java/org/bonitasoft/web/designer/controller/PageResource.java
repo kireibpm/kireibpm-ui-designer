@@ -16,7 +16,7 @@ package org.bonitasoft.web.designer.controller;
 
 import static org.bonitasoft.web.designer.config.WebSocketConfig.PREVIEWABLE_REMOVAL;
 import static org.bonitasoft.web.designer.config.WebSocketConfig.PREVIEWABLE_UPDATE;
-import static org.bonitasoft.web.designer.controller.ResponseHeadersHelper.getMovedResourceResponse;
+import static org.kireibpm.web.designer.controller.ResponseHeadersHelper.getMovedResourceResponse;
 import static org.springframework.util.StringUtils.hasText;
 
 import java.util.List;
