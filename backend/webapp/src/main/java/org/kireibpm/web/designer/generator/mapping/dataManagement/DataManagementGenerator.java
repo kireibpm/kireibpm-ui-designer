@@ -13,10 +13,13 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.web.designer.generator.mapping.dataManagement;
+package org.kireibpm.web.designer.generator.mapping.dataManagement;
 
 import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
-import org.kireibpm.web.designer.generator.mapping.dataManagement.WidgetDescription;
+import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessDataToWidgetMapper;
+import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObject;
+import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObjectContainer;
+import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObjectVisitorImpl;
 import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;

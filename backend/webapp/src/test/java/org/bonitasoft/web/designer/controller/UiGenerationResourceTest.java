@@ -25,7 +25,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import java.net.URISyntaxException;
 
 import org.bonitasoft.web.designer.generator.mapping.dataManagement.BusinessObject;
-import org.bonitasoft.web.designer.generator.mapping.dataManagement.DataManagementGenerator;
+import org.kireibpm.web.designer.generator.mapping.dataManagement.DataManagementGenerator;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;
 import org.junit.jupiter.api.BeforeEach;
