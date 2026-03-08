@@ -26,6 +26,8 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.SelectWidget;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.CheckboxWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.DateTimePickerWidget;
+
 import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
