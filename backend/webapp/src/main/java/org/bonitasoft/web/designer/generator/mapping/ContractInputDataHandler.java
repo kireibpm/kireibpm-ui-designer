@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.mapping;
 
-import org.bonitasoft.web.designer.generator.mapping.data.FormInputData;
+import org.kireibpm.web.designer.generator.mapping.data.FormInputData;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParametrizedWidgetFactory;
 import org.kireibpm.web.designer.model.contract.AbstractContractInput;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
