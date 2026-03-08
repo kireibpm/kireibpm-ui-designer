@@ -18,6 +18,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import org.bonitasoft.web.designer.generator.mapping.data.BusinessQueryDataFactory;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.*;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
+import org.kireibpm.web.designer.generator.parametrizedWidget.TextWidget;
 import org.bonitasoft.web.designer.model.JacksonJsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;
