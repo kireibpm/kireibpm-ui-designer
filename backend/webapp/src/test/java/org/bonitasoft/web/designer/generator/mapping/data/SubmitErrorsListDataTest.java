@@ -14,6 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.mapping.data;
 
+import org.kireibpm.web.designer.generator.mapping.data.SubmitErrorsListData;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;

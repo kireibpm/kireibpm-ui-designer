@@ -24,7 +24,7 @@ import org.kireibpm.web.designer.generator.mapping.FormScope;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessQueryDataFactory;
 import org.kireibpm.web.designer.generator.mapping.data.FormInputData;
 import org.kireibpm.web.designer.generator.mapping.data.FormOutputData;
-import org.bonitasoft.web.designer.generator.mapping.data.SubmitErrorsListData;
+import org.kireibpm.web.designer.generator.mapping.data.SubmitErrorsListData;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonAction;
 import org.kireibpm.web.designer.generator.mapping.strategy.PageCreationStrategy;
 import org.kireibpm.web.designer.model.contract.Contract;

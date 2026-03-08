@@ -14,7 +14,7 @@
  */
 package org.kireibpm.web.designer.generator.mapping.data;
 
-import org.bonitasoft.web.designer.generator.mapping.data.FormInputVisitor;
+import org.kireibpm.web.designer.generator.mapping.data.FormInputVisitor;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.data.Data;
 import org.bonitasoft.web.designer.model.data.DataType;
