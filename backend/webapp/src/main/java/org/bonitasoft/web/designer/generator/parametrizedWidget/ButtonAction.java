@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
-import org.bonitasoft.web.designer.generator.mapping.FormScope;
+import org.kireibpm.web.designer.generator.mapping.FormScope;
 
 public enum ButtonAction {
     NONE("None"),

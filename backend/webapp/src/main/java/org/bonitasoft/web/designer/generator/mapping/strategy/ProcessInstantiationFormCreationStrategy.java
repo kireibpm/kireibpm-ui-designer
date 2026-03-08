@@ -20,7 +20,7 @@ import org.bonitasoft.web.designer.model.page.FormContainer;
 import org.bonitasoft.web.designer.model.page.Page;
 import org.bonitasoft.web.designer.generator.mapping.ContractInputToWidgetMapper;
 import org.bonitasoft.web.designer.generator.mapping.ContractToContainerMapper;
-import org.bonitasoft.web.designer.generator.mapping.FormScope;
+import org.kireibpm.web.designer.generator.mapping.FormScope;
 import org.bonitasoft.web.designer.generator.mapping.data.BusinessQueryDataFactory;
 import org.bonitasoft.web.designer.generator.mapping.data.FormInputData;
 import org.bonitasoft.web.designer.generator.mapping.data.FormOutputData;

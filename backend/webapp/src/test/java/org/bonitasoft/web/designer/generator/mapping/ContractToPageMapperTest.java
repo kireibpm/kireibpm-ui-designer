@@ -19,6 +19,7 @@ import org.bonitasoft.web.designer.generator.mapping.data.BusinessQueryDataFacto
 import org.bonitasoft.web.designer.generator.parametrizedWidget.*;
 import org.bonitasoft.web.designer.model.JacksonJsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.generator.mapping.FormScope;
 import org.kireibpm.web.designer.model.contract.Contract;
 import org.kireibpm.web.designer.model.contract.EditMode;
 import org.bonitasoft.web.designer.model.page.*;
