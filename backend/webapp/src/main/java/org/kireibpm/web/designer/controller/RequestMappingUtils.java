@@ -13,7 +13,7 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.web.designer.controller;
+package org.kireibpm.web.designer.controller;
 
 import org.springframework.util.AntPathMatcher;
 

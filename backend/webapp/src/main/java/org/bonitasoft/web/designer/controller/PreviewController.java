@@ -14,6 +14,8 @@
  */
 package org.bonitasoft.web.designer.controller;
 
+import org.kireibpm.web.designer.controller.RequestMappingUtils;
+
 import static org.apache.commons.lang3.StringUtils.isBlank;
 import static org.apache.commons.lang3.StringUtils.isEmpty;
 import static org.springframework.http.HttpStatus.INTERNAL_SERVER_ERROR;
