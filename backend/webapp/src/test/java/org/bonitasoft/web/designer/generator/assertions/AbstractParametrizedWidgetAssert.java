@@ -16,7 +16,7 @@ package org.kireibpm.web.designer.generator.assertions;
 
 import org.assertj.core.api.AbstractAssert;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.AbstractParametrizedWidget;
-import org.bonitasoft.web.designer.generator.parametrizedWidget.LabelParametrizedWidget;
+import org.kireibpm.web.designer.generator.parametrizedWidget.LabelParametrizedWidget;
 
 import static java.lang.String.format;
 import static org.springframework.util.StringUtils.hasText;
