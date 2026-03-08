@@ -30,6 +30,8 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.DateTimePickerWidg
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.DatePickerWidget;
 
+import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonWidget;
+
 import org.kireibpm.web.designer.generator.parametrizedWidget.InputTypeResolver;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;

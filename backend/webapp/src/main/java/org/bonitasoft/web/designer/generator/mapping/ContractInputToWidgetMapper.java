@@ -24,7 +24,7 @@ import org.bonitasoft.web.designer.generator.mapping.data.FormOutputData;
 import org.bonitasoft.web.designer.generator.mapping.data.SubmitErrorsListData;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonAction;
-import org.bonitasoft.web.designer.generator.parametrizedWidget.ButtonWidget;
+import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.FileUploadWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.FileViewerWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Labeled;
