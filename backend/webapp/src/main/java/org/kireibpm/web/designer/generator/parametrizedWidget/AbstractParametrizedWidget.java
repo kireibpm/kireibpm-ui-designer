@@ -12,16 +12,13 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.generator.parametrizedWidget;
+package org.kireibpm.web.designer.generator.parametrizedWidget;
 
-import org.kireibpm.web.designer.generator.parametrizedWidget.ParametrizedWidget;
-
-import org.kireibpm.web.designer.generator.parametrizedWidget.Widget;
-
-import org.bonitasoft.web.designer.model.page.Component;
-import org.bonitasoft.web.designer.model.page.PropertyValue;
+import org.bonitasoft.web.designer.generator.parametrizedWidget.WidgetProperty;
 import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
 import org.bonitasoft.web.designer.model.ParameterType;
+import org.bonitasoft.web.designer.model.page.Component;
+import org.bonitasoft.web.designer.model.page.PropertyValue;
 
 import java.beans.IntrospectionException;
 import java.beans.Introspector;
@@ -111,7 +108,7 @@ public abstract class AbstractParametrizedWidget implements ParametrizedWidget {
         return component;
     }
 
-    protected Map<String, PropertyValue> toPropertyValues() {
+    public Map<String, PropertyValue> toPropertyValues() {
         var values = toMap().entrySet()
                 .stream()
                 .collect(Collectors.toMap(this::getEntryKey, this::createPropertyValue));

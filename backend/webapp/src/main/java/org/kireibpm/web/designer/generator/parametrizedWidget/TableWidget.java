@@ -14,7 +14,7 @@
  */
 package org.kireibpm.web.designer.generator.parametrizedWidget;
 
-import org.bonitasoft.web.designer.generator.parametrizedWidget.AbstractParametrizedWidget;
+import org.kireibpm.web.designer.generator.parametrizedWidget.AbstractParametrizedWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Widget;
 import org.bonitasoft.web.designer.generator.parametrizedWidget.WidgetProperty;
 

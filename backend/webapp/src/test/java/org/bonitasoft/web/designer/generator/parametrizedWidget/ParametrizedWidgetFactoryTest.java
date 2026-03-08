@@ -35,6 +35,7 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParametrizedWidgetFactory;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.InputWidget;
+import org.kireibpm.web.designer.generator.parametrizedWidget.AbstractParametrizedWidget;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;
 

@@ -20,6 +20,7 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.ParametrizedDataMa
 import org.kireibpm.web.designer.generator.parametrizedWidget.DatePickerWidget;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.InputWidget;
+import org.kireibpm.web.designer.generator.parametrizedWidget.AbstractParametrizedWidget;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
 
