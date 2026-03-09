@@ -14,7 +14,7 @@
  */
 package org.kireibpm.web.designer.generator.mapping.dataManagement;
 
-import org.bonitasoft.web.designer.generator.mapping.ContractInputDataHandler;
+import org.kireibpm.web.designer.generator.mapping.ContractInputDataHandler;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
 import org.kireibpm.web.designer.model.contract.ContractInput;

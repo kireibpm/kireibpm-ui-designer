@@ -41,7 +41,7 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.Valuable;
 
-import org.bonitasoft.web.designer.generator.mapping.ContractInputDataHandler;
+import org.kireibpm.web.designer.generator.mapping.ContractInputDataHandler;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessQueryData;
 import org.bonitasoft.web.designer.generator.widgets.PbDatePicker;
 import org.bonitasoft.web.designer.generator.widgets.PbDateTimePicker;

@@ -52,7 +52,7 @@ import org.kireibpm.web.designer.generator.assertions.DatePickerWidgetAssert;
 import org.kireibpm.web.designer.generator.assertions.DateTimePickerWidgetAssert;
 import org.kireibpm.web.designer.generator.assertions.InputWidgetAssert;
 import org.kireibpm.web.designer.generator.assertions.TitleWidgetAssert;
-import org.bonitasoft.web.designer.generator.mapping.ContractInputDataHandler;
+import org.kireibpm.web.designer.generator.mapping.ContractInputDataHandler;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;
