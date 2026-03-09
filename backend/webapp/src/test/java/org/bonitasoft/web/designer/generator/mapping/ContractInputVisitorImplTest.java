@@ -15,6 +15,7 @@
 package org.bonitasoft.web.designer.generator.mapping;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import org.kireibpm.web.designer.generator.mapping.ContractInputVisitorImpl;
 import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.page.Component;

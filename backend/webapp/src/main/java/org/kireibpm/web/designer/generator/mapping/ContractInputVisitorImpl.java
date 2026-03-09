@@ -12,10 +12,10 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.generator.mapping;
+package org.kireibpm.web.designer.generator.mapping;
 
 
-import org.kireibpm.web.designer.generator.mapping.ContractInputDataHandler;
+import org.bonitasoft.web.designer.generator.mapping.ContractInputToWidgetMapper;
 import org.bonitasoft.web.designer.model.ElementContainer;
 import org.kireibpm.web.designer.model.contract.ContractInput;
 import org.kireibpm.web.designer.model.contract.ContractInputVisitor;
