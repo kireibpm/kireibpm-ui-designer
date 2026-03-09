@@ -15,7 +15,7 @@
 package org.kireibpm.web.designer.generator.parametrizedWidget;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetProperty;
-import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
+import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.bonitasoft.web.designer.model.ParameterType;
 import org.bonitasoft.web.designer.model.page.Component;
 import org.bonitasoft.web.designer.model.page.PropertyValue;

@@ -19,6 +19,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
+import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.kireibpm.web.designer.generator.mapping.data.FormInputVisitor;
 import org.kireibpm.web.designer.generator.mapping.data.FormOutputData;
 import org.kireibpm.web.designer.generator.mapping.data.SubmitErrorsListData;

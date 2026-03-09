@@ -22,7 +22,7 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.InputTypeResolver;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetContainer;
 
-import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
+import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObjectDataHandler;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.WidgetDescription;

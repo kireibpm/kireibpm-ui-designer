@@ -16,7 +16,7 @@ package org.bonitasoft.web.designer.generator.parametrizedWidget;
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.TitleWidget;
 
-import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
+import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;

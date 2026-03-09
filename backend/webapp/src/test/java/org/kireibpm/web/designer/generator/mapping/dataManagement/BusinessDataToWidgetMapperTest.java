@@ -14,7 +14,7 @@
  */
 package org.kireibpm.web.designer.generator.mapping.dataManagement;
 
-import org.bonitasoft.web.designer.generator.mapping.DimensionFactory;
+import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessDataToWidgetMapper;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObjectContainer;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;

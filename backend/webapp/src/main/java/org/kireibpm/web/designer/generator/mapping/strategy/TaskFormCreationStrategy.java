@@ -17,6 +17,7 @@ package org.kireibpm.web.designer.generator.mapping.strategy;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.page.*;
 import org.bonitasoft.web.designer.generator.mapping.*;
+import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessData;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessDataLazyRef;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessQueryDataFactory;
