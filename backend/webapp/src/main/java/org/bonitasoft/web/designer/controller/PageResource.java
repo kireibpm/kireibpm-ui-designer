@@ -27,7 +27,7 @@ import javax.servlet.http.HttpServletRequest;
 
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.generator.mapping.ContractToPageMapper;
+import org.kireibpm.web.designer.generator.mapping.ContractToPageMapper;
 import org.kireibpm.web.designer.generator.mapping.FormScope;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonViewLight;
