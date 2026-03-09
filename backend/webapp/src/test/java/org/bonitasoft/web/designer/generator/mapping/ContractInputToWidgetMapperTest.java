@@ -15,6 +15,7 @@
 package org.bonitasoft.web.designer.generator.mapping;
 
 import org.kireibpm.web.designer.generator.mapping.ContractInputDataHandler;
+import org.kireibpm.web.designer.generator.mapping.ContractInputToWidgetMapper;
 import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonAction;
 import org.bonitasoft.web.designer.generator.widgets.PbInput;

@@ -16,6 +16,7 @@ package org.bonitasoft.web.designer.generator.mapping;
 
 import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.kireibpm.web.designer.generator.mapping.ContractToContainerMapper;
+import org.kireibpm.web.designer.generator.mapping.ContractInputToWidgetMapper;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;
 import org.kireibpm.web.designer.model.contract.EditMode;

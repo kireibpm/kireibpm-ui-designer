@@ -14,7 +14,7 @@
  */
 package org.kireibpm.web.designer.generator.mapping;
 
-import org.bonitasoft.web.designer.generator.mapping.ContractInputToWidgetMapper;
+import org.kireibpm.web.designer.generator.mapping.ContractInputToWidgetMapper;
 import org.kireibpm.web.designer.generator.mapping.ContractInputVisitorImpl;
 import org.kireibpm.web.designer.model.contract.Contract;
 import org.bonitasoft.web.designer.model.page.Container;
