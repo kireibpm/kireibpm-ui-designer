@@ -1,4 +1,4 @@
-package org.bonitasoft.web.designer.generator;
+package org.kireibpm.web.designer.generator;
 
 import org.junit.jupiter.api.Test;
 
