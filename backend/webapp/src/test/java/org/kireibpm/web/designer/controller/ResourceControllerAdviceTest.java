@@ -18,8 +18,6 @@ import org.bonitasoft.web.designer.common.repository.exception.InUseException;
 import org.bonitasoft.web.designer.common.repository.exception.NotAllowedException;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.controller.FakeResource;
-import org.bonitasoft.web.designer.controller.FakeService;
 import org.bonitasoft.web.designer.controller.ResourceControllerAdvice;
 import org.bonitasoft.web.designer.controller.importer.ImportException;
 import org.bonitasoft.web.designer.model.exception.ConstraintValidationException;
