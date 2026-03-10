@@ -12,10 +12,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller;
+package org.kireibpm.web.designer.controller;
 
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
+import org.bonitasoft.web.designer.controller.PageResource;
 import org.kireibpm.web.designer.generator.mapping.ContractToPageMapper;
 import org.kireibpm.web.designer.generator.mapping.FormScope;
 import org.bonitasoft.web.designer.model.ArtifactStatusReport;
