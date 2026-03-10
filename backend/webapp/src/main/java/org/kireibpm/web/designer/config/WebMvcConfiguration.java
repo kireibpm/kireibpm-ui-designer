@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.config;
+package org.kireibpm.web.designer.config;
 
 
 import static org.kireibpm.web.designer.controller.preview.PreservingCookiePathProxyServlet.P_PORTAL_PASSWORD;
@@ -24,6 +24,8 @@ import java.util.Optional;
 
 import org.apache.commons.lang3.StringUtils;
 import org.bonitasoft.web.angularjs.GeneratorProperties;
+import org.bonitasoft.web.designer.config.UiDesignerProperties;
+import org.bonitasoft.web.designer.config.WorkspaceUidProperties;
 import org.kireibpm.web.designer.controller.preview.PreservingCookiePathProxyServlet;
 import org.mitre.dsmiley.httpproxy.ProxyServlet;
 import org.springframework.beans.factory.annotation.Autowired;

@@ -15,7 +15,7 @@
 package org.kireibpm.web.designer.utils;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.bonitasoft.web.designer.config.WebMvcConfiguration;
+import org.kireibpm.web.designer.config.WebMvcConfiguration;
 import org.kireibpm.web.designer.controller.ResourceControllerAdvice;
 import org.bonitasoft.web.designer.model.JacksonJsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;

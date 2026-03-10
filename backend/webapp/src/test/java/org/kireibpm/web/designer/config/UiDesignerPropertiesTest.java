@@ -16,7 +16,7 @@ package org.kireibpm.web.designer.config;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.web.designer.Main;
+import org.kireibpm.web.designer.Main;
 import org.bonitasoft.web.designer.config.UiDesignerProperties;
 import org.bonitasoft.web.designer.config.WorkspaceProperties;
 import org.bonitasoft.web.designer.config.WorkspaceUidProperties;

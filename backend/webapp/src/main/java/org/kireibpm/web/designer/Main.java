@@ -1,4 +1,4 @@
-package org.bonitasoft.web.designer;
+package org.kireibpm.web.designer;
 
 import static org.springframework.util.StringUtils.hasText;
 

@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.config;
+package org.kireibpm.web.designer.config;
 
 import java.util.List;
 
@@ -43,6 +43,7 @@ import org.bonitasoft.web.designer.service.PageService;
 import org.bonitasoft.web.designer.service.WidgetService;
 import org.bonitasoft.web.designer.workspace.ResourcesCopier;
 import org.bonitasoft.web.designer.workspace.Workspace;
+import org.bonitasoft.web.designer.config.UiDesignerProperties;
 import org.fedorahosted.tennera.jgettext.PoParser;
 import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
 import org.springframework.context.annotation.Bean;
