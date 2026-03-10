@@ -12,16 +12,16 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller;
+package org.kireibpm.web.designer.controller;
 
 import org.bonitasoft.web.designer.common.repository.exception.InUseException;
 import org.bonitasoft.web.designer.common.repository.exception.NotAllowedException;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
+import org.bonitasoft.web.designer.controller.ErrorMessage;
 import org.bonitasoft.web.designer.model.exception.MalformedJsonException;
 import org.bonitasoft.web.designer.controller.importer.ImportException;
 import org.bonitasoft.web.designer.model.exception.ConstraintValidationException;
-import org.kireibpm.web.designer.controller.BonitaExceptionHandler;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.core.annotation.Order;
