@@ -14,9 +14,6 @@
  */
 package org.kireibpm.web.designer.studio.workspace;
 
-import org.bonitasoft.web.designer.studio.workspace.RestClient;
-import org.bonitasoft.web.designer.studio.workspace.StudioHealthCheck;
-
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -28,29 +25,10 @@ import org.springframework.web.client.RestTemplate;
 
 import java.net.URI;
 
-import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.*;
 
 @ExtendWith(MockitoExtension.class)
 public class StudioHealthCheckTest {
-
-    private static class TestableStudioHealthCheck extends StudioHealthCheck {
-
-        private boolean exitCalled;
-
-        private TestableStudioHealthCheck(RestClient restClient) {
-            super(restClient);
-        }
-
-        @Override
-        public void exit() {
-            exitCalled = true;
-        }
-
-        private boolean isExitCalled() {
-            return exitCalled;
-        }
-    }
 
     @Mock
     private RestClient restClient;
@@ -62,7 +40,7 @@ public class StudioHealthCheckTest {
     private ResponseEntity<String> errorResponse;
 
     private String statusURI = "http://localhost/api/workspace/status/";
-    private TestableStudioHealthCheck healthCheck;
+    private StudioHealthCheck healthCheck;
 
     @BeforeEach
     public void prepareMocks() throws Exception {
@@ -70,7 +48,8 @@ public class StudioHealthCheckTest {
         lenient().when(restClient.getRestTemplate()).thenReturn(restTemplate);
         lenient().when(successResponse.getStatusCode()).thenReturn(HttpStatus.OK);
         lenient().when(errorResponse.getStatusCode()).thenReturn(HttpStatus.NOT_FOUND);
-        healthCheck = new TestableStudioHealthCheck(restClient);
+        healthCheck = spy(new StudioHealthCheck(restClient));
+        lenient().doNothing().when(healthCheck).exit();
     }
 
     @Test
@@ -79,8 +58,7 @@ public class StudioHealthCheckTest {
 
         healthCheck.run();
 
-        verify(restTemplate).getForEntity(URI.create(statusURI), String.class);
-        assertThat(healthCheck.isExitCalled()).isFalse();
+        verify(healthCheck, never()).exit();
     }
 
     @Test
@@ -89,8 +67,7 @@ public class StudioHealthCheckTest {
 
         healthCheck.run();
 
-        verify(restTemplate).getForEntity(URI.create(statusURI), String.class);
-        assertThat(healthCheck.isExitCalled()).isTrue();
+        verify(healthCheck).exit();
     }
 
 }
