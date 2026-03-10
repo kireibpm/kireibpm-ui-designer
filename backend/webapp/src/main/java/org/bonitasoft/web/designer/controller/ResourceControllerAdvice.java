@@ -21,6 +21,7 @@ import org.bonitasoft.web.designer.common.repository.exception.RepositoryExcepti
 import org.bonitasoft.web.designer.model.exception.MalformedJsonException;
 import org.bonitasoft.web.designer.controller.importer.ImportException;
 import org.bonitasoft.web.designer.model.exception.ConstraintValidationException;
+import org.kireibpm.web.designer.controller.BonitaExceptionHandler;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.core.annotation.Order;
