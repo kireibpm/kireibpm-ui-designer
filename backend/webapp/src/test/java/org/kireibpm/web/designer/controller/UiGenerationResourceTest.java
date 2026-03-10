@@ -13,7 +13,7 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.web.designer.controller;
+package org.kireibpm.web.designer.controller;
 
 import static org.bonitasoft.web.designer.builder.BusinessObjectBuilder.aBusinessObject;
 import static org.kireibpm.web.designer.utils.UIDesignerMockMvcBuilder.mockServer;
@@ -26,6 +26,7 @@ import java.net.URISyntaxException;
 
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObject;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.DataManagementGenerator;
+import org.bonitasoft.web.designer.controller.UiGenerationResource;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;
 import org.junit.jupiter.api.BeforeEach;
