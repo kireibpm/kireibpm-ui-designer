@@ -12,9 +12,10 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller.utils;
+package org.kireibpm.web.designer.controller.utils;
 
 import org.apache.commons.io.FileUtils;
+import org.bonitasoft.web.designer.controller.utils.UnZipper;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
