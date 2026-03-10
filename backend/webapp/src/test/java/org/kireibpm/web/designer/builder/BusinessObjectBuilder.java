@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.builder;
+package org.kireibpm.web.designer.builder;
 
 import static org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder.aBooleanContractInput;
 import static org.kireibpm.web.designer.model.contract.builders.ContractInputBuilder.aContractInput;

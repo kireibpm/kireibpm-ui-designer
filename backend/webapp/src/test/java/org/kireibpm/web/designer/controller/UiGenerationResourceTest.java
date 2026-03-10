@@ -15,7 +15,7 @@
 
 package org.kireibpm.web.designer.controller;
 
-import static org.bonitasoft.web.designer.builder.BusinessObjectBuilder.aBusinessObject;
+import static org.kireibpm.web.designer.builder.BusinessObjectBuilder.aBusinessObject;
 import static org.kireibpm.web.designer.utils.UIDesignerMockMvcBuilder.mockServer;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.verify;
