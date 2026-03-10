@@ -15,7 +15,7 @@
 package org.kireibpm.web.designer.controller.utils;
 
 import org.apache.commons.io.FileUtils;
-import org.bonitasoft.web.designer.controller.utils.UnZipper;
+import org.kireibpm.web.designer.controller.utils.UnZipper;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

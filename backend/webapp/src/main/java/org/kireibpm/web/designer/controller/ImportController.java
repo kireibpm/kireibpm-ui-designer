@@ -20,7 +20,7 @@ import org.bonitasoft.web.designer.controller.importer.ImportException;
 import org.bonitasoft.web.designer.controller.importer.ServerImportException;
 import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
 import org.kireibpm.web.designer.controller.utils.MimeType;
-import org.bonitasoft.web.designer.controller.utils.UnZipper;
+import org.kireibpm.web.designer.controller.utils.UnZipper;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
