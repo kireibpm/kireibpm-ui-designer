@@ -20,7 +20,7 @@ import org.kireibpm.web.designer.generator.mapping.ContractToContainerMapper;
 import org.kireibpm.web.designer.generator.mapping.ContractToPageMapper;
 import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessQueryDataFactory;
-import org.bonitasoft.web.designer.generator.parametrizedWidget.*;
+import org.kireibpm.web.designer.generator.parametrizedWidget.*;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
 import org.kireibpm.web.designer.generator.parametrizedWidget.TextWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.TitleWidget;
