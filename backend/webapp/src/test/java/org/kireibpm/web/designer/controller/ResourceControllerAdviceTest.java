@@ -12,12 +12,15 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller;
+package org.kireibpm.web.designer.controller;
 
 import org.bonitasoft.web.designer.common.repository.exception.InUseException;
 import org.bonitasoft.web.designer.common.repository.exception.NotAllowedException;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
+import org.bonitasoft.web.designer.controller.FakeResource;
+import org.bonitasoft.web.designer.controller.FakeService;
+import org.bonitasoft.web.designer.controller.ResourceControllerAdvice;
 import org.bonitasoft.web.designer.controller.importer.ImportException;
 import org.bonitasoft.web.designer.model.exception.ConstraintValidationException;
 import org.junit.jupiter.api.BeforeEach;
@@ -40,7 +43,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
- * Test de {@link org.bonitasoft.web.designer.controller.ResourceControllerAdvice}
+ * Test de {@link ResourceControllerAdvice}
  */
 @ExtendWith(MockitoExtension.class)
 public class ResourceControllerAdviceTest {
