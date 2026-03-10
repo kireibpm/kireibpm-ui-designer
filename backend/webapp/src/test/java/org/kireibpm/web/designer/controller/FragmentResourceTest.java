@@ -19,7 +19,6 @@ import org.bonitasoft.web.designer.common.repository.exception.InUseException;
 import org.bonitasoft.web.designer.common.repository.exception.NotAllowedException;
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.controller.FragmentResource;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonHandlerFactory;
 import org.bonitasoft.web.designer.model.ModelException;
