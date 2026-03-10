@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.web.designer.controller;
+package org.kireibpm.web.designer.controller;
 
 import static org.bonitasoft.web.designer.config.WebSocketConfig.PREVIEWABLE_REMOVAL;
 import static org.bonitasoft.web.designer.config.WebSocketConfig.PREVIEWABLE_UPDATE;
@@ -29,7 +29,6 @@ import org.bonitasoft.web.designer.common.repository.exception.NotFoundException
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.generator.mapping.ContractToPageMapper;
 import org.kireibpm.web.designer.generator.mapping.FormScope;
-import org.kireibpm.web.designer.controller.AssetResource;
 import org.bonitasoft.web.designer.model.JsonHandler;
 import org.bonitasoft.web.designer.model.JsonViewLight;
 import org.bonitasoft.web.designer.model.asset.Asset;

@@ -16,7 +16,6 @@ package org.kireibpm.web.designer.controller;
 
 import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
 import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.controller.PageResource;
 import org.kireibpm.web.designer.generator.mapping.ContractToPageMapper;
 import org.kireibpm.web.designer.generator.mapping.FormScope;
 import org.bonitasoft.web.designer.model.ArtifactStatusReport;
@@ -78,7 +77,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultHandlers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 /**
- * Test de {@link org.bonitasoft.web.designer.controller.PageResource}
+ * Test de {@link org.kireibpm.web.designer.controller.PageResource}
  */
 @ExtendWith(MockitoExtension.class)
 class PageResourceTest {
