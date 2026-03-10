@@ -27,14 +27,14 @@ import java.util.List;
 
 import javax.servlet.http.HttpServletRequest;
 
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
-import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.JsonViewLight;
-import org.bonitasoft.web.designer.model.ModelException;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
-import org.bonitasoft.web.designer.model.page.WebResource;
-import org.bonitasoft.web.designer.service.FragmentService;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.JsonViewLight;
+import org.kireibpm.web.designer.model.ModelException;
+import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.WebResource;
+import org.kireibpm.web.designer.service.FragmentService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;

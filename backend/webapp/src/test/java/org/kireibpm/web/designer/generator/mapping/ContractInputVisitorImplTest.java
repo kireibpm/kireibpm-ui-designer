@@ -18,13 +18,13 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import org.kireibpm.web.designer.generator.mapping.ContractInputToWidgetMapper;
 import org.kireibpm.web.designer.generator.mapping.ContractInputVisitorImpl;
 import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
-import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.page.Component;
-import org.bonitasoft.web.designer.model.page.Container;
-import org.bonitasoft.web.designer.model.page.Element;
-import org.bonitasoft.web.designer.model.page.Page;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.page.Element;
+import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
-import org.bonitasoft.web.designer.model.JacksonJsonHandler;
+import org.kireibpm.web.designer.model.JacksonJsonHandler;
 import org.kireibpm.web.designer.model.contract.EditMode;
 import org.kireibpm.web.designer.model.contract.LeafContractInput;
 import org.kireibpm.web.designer.model.contract.NodeContractInput;
@@ -37,8 +37,8 @@ import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.entry;
-import static org.bonitasoft.web.designer.builder.PropertyValueBuilder.aDataPropertyValue;
-import static org.bonitasoft.web.designer.builder.PropertyValueBuilder.aInterpolationPropertyValue;
+import static org.kireibpm.web.designer.builder.PropertyValueBuilder.aDataPropertyValue;
+import static org.kireibpm.web.designer.builder.PropertyValueBuilder.aInterpolationPropertyValue;
 
 public class ContractInputVisitorImplTest {
 

@@ -21,8 +21,8 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants
 
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParametrizedWidgetFactory;
 
-import org.bonitasoft.web.designer.model.ParameterType;
-import org.bonitasoft.web.designer.model.page.PropertyValue;
+import org.kireibpm.web.designer.model.ParameterType;
+import org.kireibpm.web.designer.model.page.PropertyValue;
 import org.junit.jupiter.api.Test;
 
 import java.util.Map;

@@ -18,7 +18,7 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.AbstractParametriz
 import org.kireibpm.web.designer.generator.parametrizedWidget.Widget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetProperty;
 import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
-import org.bonitasoft.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.page.Container;
 
 @Widget
 public class WidgetContainer extends AbstractParametrizedWidget implements ParametrizedWidget {

@@ -14,8 +14,8 @@
  */
 package org.kireibpm.web.designer.controller;
 
-import org.bonitasoft.web.designer.common.repository.PageRepository;
-import org.bonitasoft.web.designer.workspace.Workspace;
+import org.kireibpm.web.designer.common.repository.PageRepository;
+import org.kireibpm.web.designer.workspace.Workspace;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

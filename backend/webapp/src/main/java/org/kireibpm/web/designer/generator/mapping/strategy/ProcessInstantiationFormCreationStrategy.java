@@ -14,10 +14,10 @@
  */
 package org.kireibpm.web.designer.generator.mapping.strategy;
 
-import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.page.Form;
-import org.bonitasoft.web.designer.model.page.FormContainer;
-import org.bonitasoft.web.designer.model.page.Page;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.page.Form;
+import org.kireibpm.web.designer.model.page.FormContainer;
+import org.kireibpm.web.designer.model.page.Page;
 import org.kireibpm.web.designer.generator.mapping.ContractInputToWidgetMapper;
 import org.kireibpm.web.designer.generator.mapping.ContractToContainerMapper;
 import org.kireibpm.web.designer.generator.mapping.FormScope;

@@ -28,7 +28,7 @@ import org.kireibpm.web.designer.generator.mapping.dataManagement.NodeBusinessOb
 import org.kireibpm.web.designer.generator.mapping.dataManagement.WidgetDescription;
 import org.kireibpm.web.designer.generator.parametrizedWidget.InputType;
 import org.kireibpm.web.designer.model.contract.ContractInput;
-import org.bonitasoft.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.page.Container;
 
 import java.util.Collections;
 

@@ -6,9 +6,9 @@ import java.io.IOException;
 
 import javax.annotation.PostConstruct;
 
-import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.config.WorkspaceProperties;
-import org.bonitasoft.web.designer.config.WorkspaceUidProperties;
+import org.kireibpm.web.designer.config.UiDesignerProperties;
+import org.kireibpm.web.designer.config.WorkspaceProperties;
+import org.kireibpm.web.designer.config.WorkspaceUidProperties;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -18,7 +18,7 @@ import org.springframework.context.annotation.EnableAspectJAutoProxy;
 import lombok.extern.slf4j.Slf4j;
 
 @Slf4j
-@SpringBootApplication(scanBasePackages = { "org.bonitasoft.web.designer", "org.kireibpm.web.designer" })
+@SpringBootApplication(scanBasePackages = { "org.kireibpm.web.designer", "org.kireibpm.web.designer" })
 @EnableConfigurationProperties({UiDesignerProperties.class, WorkspaceUidProperties.class, WorkspaceProperties.class})
 @EnableAspectJAutoProxy(proxyTargetClass = true)
 public class Main {

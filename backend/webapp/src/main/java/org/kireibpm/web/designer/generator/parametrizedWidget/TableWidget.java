@@ -18,8 +18,8 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.AbstractParametriz
 import org.kireibpm.web.designer.generator.parametrizedWidget.Widget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.WidgetProperty;
 
-import org.bonitasoft.web.designer.model.ParameterType;
-import org.bonitasoft.web.designer.model.page.PropertyValue;
+import org.kireibpm.web.designer.model.ParameterType;
+import org.kireibpm.web.designer.model.page.PropertyValue;
 
 import java.util.List;
 import java.util.Map;
@@ -27,7 +27,7 @@ import java.util.Objects;
 import java.util.stream.Collectors;
 
 import static org.kireibpm.web.designer.generator.Formatter.toDisplayName;
-import static org.bonitasoft.web.designer.model.ParameterType.EXPRESSION;
+import static org.kireibpm.web.designer.model.ParameterType.EXPRESSION;
 
 @Widget
 public class TableWidget extends AbstractParametrizedWidget {

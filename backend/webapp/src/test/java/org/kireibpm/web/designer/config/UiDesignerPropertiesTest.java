@@ -17,9 +17,9 @@ package org.kireibpm.web.designer.config;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import org.kireibpm.web.designer.Main;
-import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.config.WorkspaceProperties;
-import org.bonitasoft.web.designer.config.WorkspaceUidProperties;
+import org.kireibpm.web.designer.config.UiDesignerProperties;
+import org.kireibpm.web.designer.config.WorkspaceProperties;
+import org.kireibpm.web.designer.config.WorkspaceUidProperties;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.springframework.beans.factory.annotation.Autowired;

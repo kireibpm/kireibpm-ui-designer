@@ -14,12 +14,12 @@
  */
 package org.kireibpm.web.designer.controller;
 
-import org.bonitasoft.web.designer.ArtifactBuilder;
-import org.bonitasoft.web.designer.common.repository.PageRepository;
-import org.bonitasoft.web.designer.model.page.Page;
-import org.bonitasoft.web.designer.service.FragmentService;
-import org.bonitasoft.web.designer.service.PageService;
-import org.bonitasoft.web.designer.service.WidgetService;
+import org.kireibpm.web.designer.ArtifactBuilder;
+import org.kireibpm.web.designer.common.repository.PageRepository;
+import org.kireibpm.web.designer.model.page.Page;
+import org.kireibpm.web.designer.service.FragmentService;
+import org.kireibpm.web.designer.service.PageService;
+import org.kireibpm.web.designer.service.WidgetService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -35,7 +35,7 @@ import java.nio.file.Path;
 import static java.lang.String.format;
 import static java.nio.file.Files.write;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.kireibpm.web.designer.utils.UIDesignerMockMvcBuilder.mockServer;
 import static org.mockito.Mockito.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;

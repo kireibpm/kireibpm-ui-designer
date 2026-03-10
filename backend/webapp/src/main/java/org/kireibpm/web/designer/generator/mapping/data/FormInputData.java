@@ -15,10 +15,10 @@
 package org.kireibpm.web.designer.generator.mapping.data;
 
 import org.kireibpm.web.designer.generator.mapping.data.FormInputVisitor;
-import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.data.Data;
-import org.bonitasoft.web.designer.model.data.DataType;
-import org.bonitasoft.web.designer.model.page.PageData;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.data.Data;
+import org.kireibpm.web.designer.model.data.DataType;
+import org.kireibpm.web.designer.model.page.PageData;
 import org.kireibpm.web.designer.model.contract.Contract;
 
 import java.io.IOException;

@@ -23,9 +23,9 @@ import java.util.List;
 import java.util.Optional;
 
 import org.apache.commons.lang3.StringUtils;
-import org.bonitasoft.web.angularjs.GeneratorProperties;
-import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.config.WorkspaceUidProperties;
+import org.kireibpm.web.angularjs.GeneratorProperties;
+import org.kireibpm.web.designer.config.UiDesignerProperties;
+import org.kireibpm.web.designer.config.WorkspaceUidProperties;
 import org.kireibpm.web.designer.controller.preview.PreservingCookiePathProxyServlet;
 import org.mitre.dsmiley.httpproxy.ProxyServlet;
 import org.springframework.beans.factory.annotation.Autowired;

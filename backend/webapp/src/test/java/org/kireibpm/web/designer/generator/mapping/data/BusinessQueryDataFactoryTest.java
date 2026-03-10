@@ -16,7 +16,7 @@ package org.kireibpm.web.designer.generator.mapping.data;
 
 import org.kireibpm.web.designer.generator.mapping.data.BusinessQueryDataFactory;
 import org.kireibpm.web.designer.model.contract.EditMode;
-import org.bonitasoft.web.designer.model.page.PageData;
+import org.kireibpm.web.designer.model.page.PageData;
 import org.junit.jupiter.api.Test;
 
 import java.util.Set;

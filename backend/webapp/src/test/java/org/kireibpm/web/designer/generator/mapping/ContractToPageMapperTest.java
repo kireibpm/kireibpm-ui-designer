@@ -24,14 +24,14 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.*;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ParameterConstants;
 import org.kireibpm.web.designer.generator.parametrizedWidget.TextWidget;
 import org.kireibpm.web.designer.generator.parametrizedWidget.TitleWidget;
-import org.bonitasoft.web.designer.model.JacksonJsonHandler;
-import org.bonitasoft.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.JacksonJsonHandler;
+import org.kireibpm.web.designer.model.JsonHandler;
 import org.kireibpm.web.designer.generator.parametrizedWidget.Alignment;
 import org.kireibpm.web.designer.generator.parametrizedWidget.ButtonAction;
 import org.kireibpm.web.designer.generator.mapping.FormScope;
 import org.kireibpm.web.designer.model.contract.Contract;
 import org.kireibpm.web.designer.model.contract.EditMode;
-import org.bonitasoft.web.designer.model.page.*;
+import org.kireibpm.web.designer.model.page.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.junit.jupiter.MockitoExtension;
@@ -40,8 +40,8 @@ import java.util.ArrayList;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.entry;
-import static org.bonitasoft.web.designer.builder.PropertyValueBuilder.*;
-import static org.bonitasoft.web.designer.builder.VariableBuilder.*;
+import static org.kireibpm.web.designer.builder.PropertyValueBuilder.*;
+import static org.kireibpm.web.designer.builder.VariableBuilder.*;
 import static org.kireibpm.web.designer.model.contract.builders.ContractBuilder.*;
 
 @ExtendWith(MockitoExtension.class)

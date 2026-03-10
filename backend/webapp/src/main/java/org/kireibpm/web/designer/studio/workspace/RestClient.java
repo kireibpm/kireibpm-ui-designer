@@ -14,7 +14,7 @@
  */
 package org.kireibpm.web.designer.studio.workspace;
 
-import org.bonitasoft.web.designer.config.WorkspaceProperties;
+import org.kireibpm.web.designer.config.WorkspaceProperties;
 import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestTemplate;
 

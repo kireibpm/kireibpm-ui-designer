@@ -14,19 +14,19 @@
  */
 package org.kireibpm.web.designer.controller;
 
-import org.bonitasoft.web.designer.builder.FragmentBuilder;
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
-import org.bonitasoft.web.designer.config.UiDesignerProperties;
-import org.bonitasoft.web.designer.model.DesignerArtifact;
-import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.JsonHandlerFactory;
-import org.bonitasoft.web.designer.model.ArtifactStatusReport;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationResult;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStatus;
-import org.bonitasoft.web.designer.model.migrationReport.MigrationStepReport;
-import org.bonitasoft.web.designer.service.FragmentService;
+import org.kireibpm.web.designer.builder.FragmentBuilder;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.config.UiDesignerProperties;
+import org.kireibpm.web.designer.model.DesignerArtifact;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.JsonHandlerFactory;
+import org.kireibpm.web.designer.model.ArtifactStatusReport;
+import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.migrationReport.MigrationResult;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStatus;
+import org.kireibpm.web.designer.model.migrationReport.MigrationStepReport;
+import org.kireibpm.web.designer.service.FragmentService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -40,7 +40,7 @@ import org.springframework.test.web.servlet.ResultActions;
 
 import java.util.Collections;
 
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
 import static org.kireibpm.web.designer.utils.UIDesignerMockMvcBuilder.mockServer;
 import static org.mockito.Mockito.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;

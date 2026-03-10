@@ -14,17 +14,17 @@
  */
 package org.kireibpm.web.designer.controller;
 
-import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.Assetable;
-import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.asset.Asset;
-import org.bonitasoft.web.designer.model.asset.AssetType;
-import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.controller.asset.AssetService;
-import org.bonitasoft.web.designer.controller.asset.AssetService.OrderType;
-import org.bonitasoft.web.designer.controller.importer.ServerImportException;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.Assetable;
+import org.kireibpm.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.asset.AssetType;
+import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.controller.asset.AssetService;
+import org.kireibpm.web.designer.controller.asset.AssetService.OrderType;
+import org.kireibpm.web.designer.controller.importer.ServerImportException;
 import org.kireibpm.web.designer.controller.utils.HttpFile;
-import org.bonitasoft.web.designer.service.AssetableArtifactService;
+import org.kireibpm.web.designer.service.AssetableArtifactService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
@@ -42,8 +42,8 @@ import java.util.Optional;
 import static java.lang.Boolean.TRUE;
 import static java.util.Optional.ofNullable;
 import static org.kireibpm.web.designer.config.WebSocketConfig.PREVIEWABLE_UPDATE;
-import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.DECREMENT;
-import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.INCREMENT;
+import static org.kireibpm.web.designer.controller.asset.AssetService.OrderType.DECREMENT;
+import static org.kireibpm.web.designer.controller.asset.AssetService.OrderType.INCREMENT;
 import static org.kireibpm.web.designer.controller.utils.HttpFile.getOriginalFilename;
 
 public abstract class AssetResource<T extends Identifiable & Assetable, S extends AssetableArtifactService<T>> {

@@ -24,7 +24,7 @@ import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationTy
 import org.kireibpm.web.designer.model.contract.Contract;
 import org.kireibpm.web.designer.model.contract.ContractInput;
 import org.kireibpm.web.designer.model.contract.NodeContractInput;
-import org.bonitasoft.web.designer.model.page.PageData;
+import org.kireibpm.web.designer.model.page.PageData;
 import org.springframework.stereotype.Component;
 
 @Component

@@ -61,7 +61,7 @@ import org.kireibpm.web.designer.model.contract.DataReference;
 import org.kireibpm.web.designer.model.contract.EditMode;
 import org.kireibpm.web.designer.model.contract.LeafContractInput;
 import org.kireibpm.web.designer.model.contract.NodeContractInput;
-import org.bonitasoft.web.designer.model.page.PropertyValue;
+import org.kireibpm.web.designer.model.page.PropertyValue;
 import org.junit.jupiter.api.Test;
 
 import java.time.LocalDate;

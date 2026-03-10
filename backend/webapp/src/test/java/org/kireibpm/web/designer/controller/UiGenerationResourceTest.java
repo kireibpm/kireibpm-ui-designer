@@ -26,8 +26,8 @@ import java.net.URISyntaxException;
 
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObject;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.DataManagementGenerator;
-import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.JsonHandlerFactory;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.JsonHandlerFactory;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

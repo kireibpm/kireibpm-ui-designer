@@ -23,12 +23,12 @@ import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingTyp
 import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;
 import org.kireibpm.web.designer.model.contract.ContractInput;
 import org.kireibpm.web.designer.model.contract.LeafContractInput;
-import org.bonitasoft.web.designer.model.data.DataType;
-import org.bonitasoft.web.designer.model.data.Variable;
-import org.bonitasoft.web.designer.model.page.Component;
-import org.bonitasoft.web.designer.model.page.Container;
-import org.bonitasoft.web.designer.model.page.Element;
-import org.bonitasoft.web.designer.model.page.PropertyValue;
+import org.kireibpm.web.designer.model.data.DataType;
+import org.kireibpm.web.designer.model.data.Variable;
+import org.kireibpm.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.page.Element;
+import org.kireibpm.web.designer.model.page.PropertyValue;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;

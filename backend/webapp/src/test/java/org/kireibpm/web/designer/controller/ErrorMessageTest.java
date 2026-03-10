@@ -14,7 +14,7 @@
  */
 package org.kireibpm.web.designer.controller;
 
-import org.bonitasoft.web.designer.controller.ErrorMessage;
+import org.kireibpm.web.designer.controller.ErrorMessage;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;

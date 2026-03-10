@@ -14,21 +14,21 @@
  */
 package org.kireibpm.web.designer.controller;
 
-import org.bonitasoft.web.designer.common.repository.exception.InUseException;
-import org.bonitasoft.web.designer.common.repository.exception.NotAllowedException;
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
-import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.config.WorkspaceProperties;
-import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.JsonHandlerFactory;
-import org.bonitasoft.web.designer.model.ArtifactStatusReport;
-import org.bonitasoft.web.designer.model.asset.Asset;
-import org.bonitasoft.web.designer.model.asset.AssetType;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
-import org.bonitasoft.web.designer.model.page.Page;
-import org.bonitasoft.web.designer.model.widget.Property;
-import org.bonitasoft.web.designer.model.widget.Widget;
-import org.bonitasoft.web.designer.service.DefaultWidgetService;
+import org.kireibpm.web.designer.common.repository.exception.InUseException;
+import org.kireibpm.web.designer.common.repository.exception.NotAllowedException;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.config.WorkspaceProperties;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.JsonHandlerFactory;
+import org.kireibpm.web.designer.model.ArtifactStatusReport;
+import org.kireibpm.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.asset.AssetType;
+import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.Page;
+import org.kireibpm.web.designer.model.widget.Property;
+import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.service.DefaultWidgetService;
 import org.kireibpm.web.designer.utils.UIDesignerMockMvcBuilder;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -52,13 +52,13 @@ import static com.jayway.jsonassert.impl.matcher.IsCollectionWithSize.hasSize;
 import static java.nio.file.Files.readAllBytes;
 import static java.time.Instant.parse;
 import static java.util.Arrays.asList;
-import static org.bonitasoft.web.designer.builder.AssetBuilder.anAsset;
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.PropertyBuilder.aProperty;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
-import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.DECREMENT;
-import static org.bonitasoft.web.designer.controller.asset.AssetService.OrderType.INCREMENT;
+import static org.kireibpm.web.designer.builder.AssetBuilder.anAsset;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.PropertyBuilder.aProperty;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.controller.asset.AssetService.OrderType.DECREMENT;
+import static org.kireibpm.web.designer.controller.asset.AssetService.OrderType.INCREMENT;
 import static org.hamcrest.CoreMatchers.*;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.*;
@@ -68,7 +68,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultHandlers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 /**
- * Test de {@link org.bonitasoft.web.designer.controller.WidgetResource}
+ * Test de {@link org.kireibpm.web.designer.controller.WidgetResource}
  */
 @ExtendWith(MockitoExtension.class)
 class WidgetResourceTest {

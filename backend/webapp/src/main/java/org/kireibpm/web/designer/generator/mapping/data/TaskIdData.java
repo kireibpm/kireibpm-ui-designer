@@ -14,10 +14,10 @@
  */
 package org.kireibpm.web.designer.generator.mapping.data;
 
-import org.bonitasoft.web.designer.model.data.Data;
-import org.bonitasoft.web.designer.model.page.PageData;
+import org.kireibpm.web.designer.model.data.Data;
+import org.kireibpm.web.designer.model.page.PageData;
 
-import static org.bonitasoft.web.designer.model.data.DataType.URLPARAMETER;
+import static org.kireibpm.web.designer.model.data.DataType.URLPARAMETER;
 
 public class TaskIdData implements PageData {
 

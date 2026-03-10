@@ -3,6 +3,6 @@
 
     <include resource="org/springframework/boot/logging/logback/base.xml"/>
 
-    <logger name="org.bonitasoft.web.designer" level="INFO"/>
+    <logger name="org.kireibpm.web.designer" level="INFO"/>
 
 </configuration>

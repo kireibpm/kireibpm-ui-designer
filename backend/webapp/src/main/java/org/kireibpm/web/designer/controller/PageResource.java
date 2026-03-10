@@ -25,18 +25,18 @@ import java.util.Set;
 
 import javax.servlet.http.HttpServletRequest;
 
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
-import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
 import org.kireibpm.web.designer.generator.mapping.ContractToPageMapper;
 import org.kireibpm.web.designer.generator.mapping.FormScope;
-import org.bonitasoft.web.designer.model.JsonHandler;
-import org.bonitasoft.web.designer.model.JsonViewLight;
-import org.bonitasoft.web.designer.model.asset.Asset;
+import org.kireibpm.web.designer.model.JsonHandler;
+import org.kireibpm.web.designer.model.JsonViewLight;
+import org.kireibpm.web.designer.model.asset.Asset;
 import org.kireibpm.web.designer.model.contract.Contract;
-import org.bonitasoft.web.designer.model.page.Page;
-import org.bonitasoft.web.designer.model.page.WebResource;
-import org.bonitasoft.web.designer.service.PageService;
-import org.bonitasoft.web.designer.service.exception.IncompatibleException;
+import org.kireibpm.web.designer.model.page.Page;
+import org.kireibpm.web.designer.model.page.WebResource;
+import org.kireibpm.web.designer.service.PageService;
+import org.kireibpm.web.designer.service.exception.IncompatibleException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;

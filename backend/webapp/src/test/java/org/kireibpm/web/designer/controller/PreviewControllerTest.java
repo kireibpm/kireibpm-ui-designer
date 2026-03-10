@@ -14,15 +14,15 @@
  */
 package org.kireibpm.web.designer.controller;
 
-import org.bonitasoft.web.designer.ArtifactBuilder;
-import org.bonitasoft.web.designer.config.WorkspaceProperties;
-import org.bonitasoft.web.designer.config.WorkspaceUidProperties;
-import org.bonitasoft.web.designer.model.fragment.Fragment;
-import org.bonitasoft.web.designer.model.page.Page;
-import org.bonitasoft.web.designer.common.generator.rendering.GenerationException;
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
-import org.bonitasoft.web.designer.common.repository.PageRepository;
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.ArtifactBuilder;
+import org.kireibpm.web.designer.config.WorkspaceProperties;
+import org.kireibpm.web.designer.config.WorkspaceUidProperties;
+import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.Page;
+import org.kireibpm.web.designer.common.generator.rendering.GenerationException;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
+import org.kireibpm.web.designer.common.repository.PageRepository;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -36,8 +36,8 @@ import java.nio.file.Paths;
 import static java.nio.file.Files.readAllBytes;
 import static javax.servlet.http.HttpServletResponse.SC_TEMPORARY_REDIRECT;
 import static junit.framework.Assert.assertEquals;
-import static org.bonitasoft.web.designer.builder.FragmentBuilder.aFragment;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.FragmentBuilder.aFragment;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.when;

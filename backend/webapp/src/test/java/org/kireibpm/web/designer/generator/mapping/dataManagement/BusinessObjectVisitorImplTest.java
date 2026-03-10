@@ -16,17 +16,17 @@
 package org.kireibpm.web.designer.generator.mapping.dataManagement;
 
 import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
-import org.bonitasoft.web.designer.model.ElementContainer;
-import org.bonitasoft.web.designer.model.ParameterType;
+import org.kireibpm.web.designer.model.ElementContainer;
+import org.kireibpm.web.designer.model.ParameterType;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessDataToWidgetMapper;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObjectContainer;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObjectVisitorImpl;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
 import org.kireibpm.web.designer.model.contract.BusinessDataReference;
 import org.kireibpm.web.designer.model.contract.LeafContractInput;
-import org.bonitasoft.web.designer.model.page.Component;
-import org.bonitasoft.web.designer.model.page.Container;
-import org.bonitasoft.web.designer.model.page.Element;
+import org.kireibpm.web.designer.model.page.Component;
+import org.kireibpm.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.page.Element;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

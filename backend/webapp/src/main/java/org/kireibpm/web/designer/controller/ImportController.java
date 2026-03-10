@@ -15,10 +15,10 @@
 package org.kireibpm.web.designer.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.bonitasoft.web.designer.ArtifactBuilder;
-import org.bonitasoft.web.designer.controller.importer.ImportException;
-import org.bonitasoft.web.designer.controller.importer.ServerImportException;
-import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
+import org.kireibpm.web.designer.ArtifactBuilder;
+import org.kireibpm.web.designer.controller.importer.ImportException;
+import org.kireibpm.web.designer.controller.importer.ServerImportException;
+import org.kireibpm.web.designer.controller.importer.report.ImportReport;
 import org.kireibpm.web.designer.controller.utils.MimeType;
 import org.kireibpm.web.designer.controller.utils.UnZipper;
 import org.springframework.http.MediaType;
@@ -35,7 +35,7 @@ import java.io.IOException;
 import java.nio.file.Path;
 import java.util.zip.ZipException;
 
-import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.CANNOT_OPEN_ZIP;
+import static org.kireibpm.web.designer.controller.importer.ImportException.Type.CANNOT_OPEN_ZIP;
 import static org.springframework.http.HttpStatus.CREATED;
 
 @Controller

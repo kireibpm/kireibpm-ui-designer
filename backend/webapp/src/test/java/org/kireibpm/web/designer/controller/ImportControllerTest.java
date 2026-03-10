@@ -15,11 +15,11 @@
 package org.kireibpm.web.designer.controller;
 
 
-import org.bonitasoft.web.designer.ArtifactBuilder;
-import org.bonitasoft.web.designer.DefaultArtifactBuilder;
-import org.bonitasoft.web.designer.controller.importer.ImportException;
-import org.bonitasoft.web.designer.controller.importer.ImportException.Type;
-import org.bonitasoft.web.designer.controller.importer.report.ImportReport;
+import org.kireibpm.web.designer.ArtifactBuilder;
+import org.kireibpm.web.designer.DefaultArtifactBuilder;
+import org.kireibpm.web.designer.controller.importer.ImportException;
+import org.kireibpm.web.designer.controller.importer.ImportException.Type;
+import org.kireibpm.web.designer.controller.importer.report.ImportReport;
 import org.kireibpm.web.designer.controller.utils.UnZipper;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -38,10 +38,10 @@ import java.nio.file.Path;
 import java.util.zip.ZipException;
 
 import static java.util.stream.Collectors.toList;
-import static org.bonitasoft.web.designer.builder.ImportReportBuilder.anImportReportFor;
-import static org.bonitasoft.web.designer.builder.PageBuilder.aPage;
-import static org.bonitasoft.web.designer.builder.WidgetBuilder.aWidget;
-import static org.bonitasoft.web.designer.controller.importer.ImportException.Type.MODEL_NOT_FOUND;
+import static org.kireibpm.web.designer.builder.ImportReportBuilder.anImportReportFor;
+import static org.kireibpm.web.designer.builder.PageBuilder.aPage;
+import static org.kireibpm.web.designer.builder.WidgetBuilder.aWidget;
+import static org.kireibpm.web.designer.controller.importer.ImportException.Type.MODEL_NOT_FOUND;
 import static org.kireibpm.web.designer.utils.UIDesignerMockMvcBuilder.mockServer;
 import static org.hamcrest.Matchers.containsInAnyOrder;
 import static org.mockito.ArgumentMatchers.*;

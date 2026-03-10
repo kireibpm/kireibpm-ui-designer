@@ -14,10 +14,10 @@
  */
 package org.kireibpm.web.designer.generator.mapping.dataManagement;
 
-import org.bonitasoft.web.designer.model.data.DataType;
-import org.bonitasoft.web.designer.model.data.Variable;
-import org.bonitasoft.web.designer.model.page.Container;
-import org.bonitasoft.web.designer.model.page.Element;
+import org.kireibpm.web.designer.model.data.DataType;
+import org.kireibpm.web.designer.model.data.Variable;
+import org.kireibpm.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.page.Element;
 import org.kireibpm.web.designer.generator.mapping.DimensionFactory;
 import org.kireibpm.web.designer.generator.mapping.data.BusinessDataLazyRef;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessObjectDataHandler;

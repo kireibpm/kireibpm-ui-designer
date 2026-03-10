@@ -19,7 +19,7 @@ import org.kireibpm.web.designer.generator.parametrizedWidget.InputWidget;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.web.designer.model.ParameterType.INTERPOLATION;
+import static org.kireibpm.web.designer.model.ParameterType.INTERPOLATION;
 
 public class InputWidgetTest {
 

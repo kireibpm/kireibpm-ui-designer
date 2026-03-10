@@ -16,9 +16,9 @@ package org.kireibpm.web.designer.generator.mapping.dataManagement;
 
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonView;
-import org.bonitasoft.web.designer.model.JsonViewPersistence;
-import org.bonitasoft.web.designer.model.data.Variable;
-import org.bonitasoft.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.JsonViewPersistence;
+import org.kireibpm.web.designer.model.data.Variable;
+import org.kireibpm.web.designer.model.page.Container;
 
 import java.util.HashMap;
 import java.util.Map;

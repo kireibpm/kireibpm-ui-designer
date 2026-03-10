@@ -21,12 +21,12 @@ import static org.springframework.http.HttpStatus.INTERNAL_SERVER_ERROR;
 import java.io.IOException;
 import java.util.Optional;
 
-import org.bonitasoft.web.designer.ArtifactBuilder;
-import org.bonitasoft.web.designer.model.Identifiable;
-import org.bonitasoft.web.designer.model.ModelException;
-import org.bonitasoft.web.designer.service.FragmentService;
-import org.bonitasoft.web.designer.service.PageService;
-import org.bonitasoft.web.designer.service.WidgetService;
+import org.kireibpm.web.designer.ArtifactBuilder;
+import org.kireibpm.web.designer.model.Identifiable;
+import org.kireibpm.web.designer.model.ModelException;
+import org.kireibpm.web.designer.service.FragmentService;
+import org.kireibpm.web.designer.service.PageService;
+import org.kireibpm.web.designer.service.WidgetService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;

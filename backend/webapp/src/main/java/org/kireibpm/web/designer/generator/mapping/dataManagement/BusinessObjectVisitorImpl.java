@@ -16,11 +16,11 @@ package org.kireibpm.web.designer.generator.mapping.dataManagement;
 
 import org.kireibpm.web.designer.generator.mapping.dataManagement.BusinessDataToWidgetMapper;
 import org.kireibpm.web.designer.generator.mapping.dataManagement.NodeBusinessObjectInput;
-import org.bonitasoft.web.designer.model.ElementContainer;
+import org.kireibpm.web.designer.model.ElementContainer;
 import org.kireibpm.web.designer.model.contract.ContractInputVisitor;
 import org.kireibpm.web.designer.model.contract.LeafContractInput;
 import org.kireibpm.web.designer.model.contract.NodeContractInput;
-import org.bonitasoft.web.designer.model.page.Container;
+import org.kireibpm.web.designer.model.page.Container;
 
 import java.util.Collections;
 

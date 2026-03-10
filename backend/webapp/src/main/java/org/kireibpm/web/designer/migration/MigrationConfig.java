@@ -14,14 +14,14 @@
  */
 package org.kireibpm.web.designer.migration;
 
-import org.bonitasoft.web.designer.model.fragment.Fragment;
-import org.bonitasoft.web.designer.model.page.Page;
-import org.bonitasoft.web.designer.model.widget.Widget;
-import org.bonitasoft.web.designer.common.repository.FragmentRepository;
-import org.bonitasoft.web.designer.common.repository.PageRepository;
-import org.bonitasoft.web.designer.common.repository.WidgetRepository;
-import org.bonitasoft.web.designer.UiDesignerCore;
-import org.bonitasoft.web.designer.migration.LiveRepositoryUpdate;
+import org.kireibpm.web.designer.model.fragment.Fragment;
+import org.kireibpm.web.designer.model.page.Page;
+import org.kireibpm.web.designer.model.widget.Widget;
+import org.kireibpm.web.designer.common.repository.FragmentRepository;
+import org.kireibpm.web.designer.common.repository.PageRepository;
+import org.kireibpm.web.designer.common.repository.WidgetRepository;
+import org.kireibpm.web.designer.UiDesignerCore;
+import org.kireibpm.web.designer.migration.LiveRepositoryUpdate;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 

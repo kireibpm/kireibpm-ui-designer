@@ -15,11 +15,11 @@
 package org.kireibpm.web.designer.generator.mapping.data;
 
 import org.kireibpm.web.designer.generator.mapping.data.TaskIdData;
-import org.bonitasoft.web.designer.model.data.Data;
-import org.bonitasoft.web.designer.model.page.PageData;
+import org.kireibpm.web.designer.model.data.Data;
+import org.kireibpm.web.designer.model.page.PageData;
 
 import static java.lang.String.format;
-import static org.bonitasoft.web.designer.model.data.DataType.URL;
+import static org.kireibpm.web.designer.model.data.DataType.URL;
 
 public class ContextData implements PageData {
 

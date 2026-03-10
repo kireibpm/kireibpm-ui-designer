@@ -14,12 +14,12 @@
  */
 package org.kireibpm.web.designer.controller;
 
-import org.bonitasoft.web.designer.common.repository.exception.InUseException;
-import org.bonitasoft.web.designer.common.repository.exception.NotAllowedException;
-import org.bonitasoft.web.designer.common.repository.exception.NotFoundException;
-import org.bonitasoft.web.designer.common.repository.exception.RepositoryException;
-import org.bonitasoft.web.designer.controller.importer.ImportException;
-import org.bonitasoft.web.designer.model.exception.ConstraintValidationException;
+import org.kireibpm.web.designer.common.repository.exception.InUseException;
+import org.kireibpm.web.designer.common.repository.exception.NotAllowedException;
+import org.kireibpm.web.designer.common.repository.exception.NotFoundException;
+import org.kireibpm.web.designer.common.repository.exception.RepositoryException;
+import org.kireibpm.web.designer.controller.importer.ImportException;
+import org.kireibpm.web.designer.model.exception.ConstraintValidationException;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
