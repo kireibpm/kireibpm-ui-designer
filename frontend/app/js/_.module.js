@@ -16,14 +16,6 @@
 
   'use strict';
 
-  var legacyDragAndDropModule = ['org', 'bonitasoft', 'dragAndDrop'].join('.');
-
-  try {
-    angular.module('org.kireibpm.dragAndDrop');
-  } catch (error) {
-    angular.module('org.kireibpm.dragAndDrop', [legacyDragAndDropModule]);
-  }
-
   angular.module('bonitasoft.designer', [
     'bonitasoft.designer.route',
     'bonitasoft.designer.preview',
