@@ -9,12 +9,13 @@ on:
         required: true
       pushToJfrog:
         description: true to push on artifactory
+        type: boolean
         default: false
         required: true
       createPR:
         description: Create PR on dependencies
         type: boolean
-        default: "true"
+        default: true
   repository_dispatch:
     types: [github-publish]
 
@@ -107,13 +108,6 @@ jobs:
         if: ${{ success() && ( github.event.action != 'github-publish' &&  github.event.inputs.pushToJfrog != 'true')}}
         run: ./mvnw -B package --file pom.xml -DskipTests
 
-      - name: Send message to Slack channel
-        if: ${{ success() && ( github.event.action == 'github-publish' ||  github.event.inputs.pushToJfrog == 'true')}}
-        uses: bonitasoft/notify-slack-action@v1
-        with:
-          keeper-secret-config: ${{ secrets.KSM_CONFIG }}
-          channel-id: ${{ vars.UID_SLACK_CHANNEL_ID }}
-          message: ":white_check_mark: UI-Designer release ${{ steps.version.outputs.test }} successfully. PRs to integrate will be opened on dedicated repositories :mini-gg:"
 
   openPrOnDedicatedRepositories:
     needs: publishBinaries

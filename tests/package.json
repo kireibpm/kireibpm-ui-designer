@@ -1,7 +1,7 @@
 {
   "name": "tests",
   "version": "0.0.1",
-  "description": "Bonitasoft tests",
+  "description": "KireiBPM UI Designer tests",
   "main": "index.js",
   "engine": {
     "npm": ">=2.0.0"
@@ -28,9 +28,9 @@
   "author": "",
   "license": "GPL-2.0",
   "bugs": {
-    "url": "https://github.com/bonitasoft/bonita-ui-designer/issues"
+    "url": "https://github.com/kireibpm/kireibpm-ui-designer/issues"
   },
-  "homepage": "https://github.com/bonitasoft/bonita-ui-designer",
+  "homepage": "https://github.com/kireibpm/kireibpm-ui-designer",
   "dependencies": {
     "connect": "^3.3.5",
     "http-proxy": "^1.11.1",

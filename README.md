@@ -1,9 +1,9 @@
-# Bonita UI designer ![Build](https://github.com/bonitasoft/bonita-ui-designer-internal/workflows/Build/badge.svg)
+# KireiBPM UI Designer ![Build](https://github.com/kireibpm/kireibpm-ui-designer/actions/workflows/build.yml/badge.svg)
 
 
-![The WYSIWYG web editor by Bonita.](img/WysiwygUIDEditor.png)
+![The WYSIWYG web editor by KireiBPM.](img/WysiwygUIDEditor.png)
 
-Create your own pages for your Bonita application or your own project.
+Create your own pages for your KireiBPM application or your own project.
 
 ## KireiBPM packaging notes
 
@@ -39,17 +39,17 @@ or
 
 * Build docker image:
 
-        docker build -t bonita/ui-designer
+    docker build -t kireibpm/ui-designer
 
 * Run it :
     
-        docker run --name uid -d -p 50000:8080 bonita/ui-designer
+    docker run --name uid -d -p 50000:8080 kireibpm/ui-designer
 
 ### Usage
 
 Application is now available at http://localhost:50000/bonita/
 
-Start creating your pages, take a look at the [Documentation][documentation].
+Start creating your pages, take a look at the [documentation][documentation].
 
 ## To go further
 
@@ -57,15 +57,15 @@ Start creating your pages, take a look at the [Documentation][documentation].
 ### How does it work
 
 The UI-designer is composed of a Java backend application and an AngularJs frontend.
-It is packaged in a war file and provided by default in the [Bonita Studio][studio-repo]
+It is packaged in a war file and provided by default in the [KireiBPM Studio][studio-repo]
 
-It produces standalone AngularJs pages that are compatible with Bonita platform.
+It produces standalone AngularJs pages that are compatible with KireiBPM platform.
 
 ## Contribute
 
 
 ### Report issues
-If you want to report an issue or a bug use our [official bugtracker](https://bonita.atlassian.net/projects/BBPMC)
+If you want to report an issue or a bug use our [GitHub issue tracker](https://github.com/kireibpm/kireibpm-ui-designer/issues)
 
 
 ### How to contribute
@@ -149,17 +149,17 @@ Now you can debug your application with breakpoint.
 
 #### Docker
 
-You can run the ui-designer locally using Docker (of course, you need to install Docker to do so).
+You can run the UI Designer locally using Docker (of course, you need to install Docker to do so).
 The Dockerfile is a really simple one, using a base image with java7, adding the build standalone jar and starting it.
 Before building docker image, you need to build the project.
 
 To build the image :
 
-    docker build -t bonita/ui-designer .
+    docker build -t kireibpm/ui-designer .
 
 To run the image built with the previous command :
 
-    docker run -p 8080 bonita/ui-designer
+    docker run -p 8080 kireibpm/ui-designer
 
 This will start the builder on a random port on your docker host (*either the local host if you're running linux, or the boot2docker VM if you're on MacOS*). For boot2docker, you can find your VM IP with :
 
@@ -174,7 +174,7 @@ For example, the application can start on [http://192.168.59.103:49153/designer]
 
 You can also run the image on a fixed port, 8000 for example, with :
 
-    docker run -p 8000:8080 bonita/ui-designer
+    docker run -p 8000:8080 kireibpm/ui-designer
     
     
     
@@ -187,9 +187,9 @@ You can also run the image on a fixed port, 8000 for example, with :
 [maven]: https://maven.apache.org/
 [java]: https://www.java.com/fr/download/
 [docker]: https://www.docker.com/
-[studio-repo]: https://github.com/bonitasoft/bonita-studio
-[download]: https://www.bonitasoft.com/downloads
-[documentation]: https://documentation.bonitasoft.com
-[contributing.md]: https://github.com/bonitasoft/bonita-developer-resources/blob/master/CONTRIBUTING.MD
+[studio-repo]: https://github.com/kireibpm/kireibpm-studio
+[download]: https://github.com/kireibpm/kireibpm-ui-designer/releases
+[documentation]: https://github.com/kireibpm/kireibpm-ui-designer#readme
+[contributing.md]: ./CONTRIBUTING.MD
 
     

@@ -374,7 +374,7 @@
                                     <properties>
                                         <bonitaMinorVersion>${bonitaMinorVersion}</bonitaMinorVersion>
                                         <templateDir>${project.basedir}/src/main/groovy/templates</templateDir>
-                                        <outputFileName>${project.build.directory}/bonita-ui-designer-dependencies.adoc</outputFileName>
+                                        <outputFileName>${project.build.directory}/kireibpm-ui-designer-dependencies.adoc</outputFileName>
                                         <mavenLicensesFile>${project.build.directory}/generated-resources/licenses.xml</mavenLicensesFile>
                                         <pageNodeJsDepFile>${project.build.directory}/artifact-builder/META-INF/NODE_DEPENDENCIES.json</pageNodeJsDepFile>
                                         <editorNodeJsDepFile>${project.basedir}/../../frontend/ui-designer-frontend-dependencies.json</editorNodeJsDepFile>

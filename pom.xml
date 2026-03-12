@@ -8,9 +8,9 @@
 
     <packaging>pom</packaging>
 
-    <name>Bonita UI-Designer</name>
-    <description>Wysiwyg editor for Bonita</description>
-    <url>https://www.bonitasoft.com</url>
+    <name>KireiBPM UI Designer</name>
+    <description>WYSIWYG editor for KireiBPM</description>
+    <url>https://github.com/kireibpm/kireibpm-ui-designer</url>
 
     <properties>
         <!-- Properties encoding used by the maven compiler -->
@@ -46,11 +46,11 @@
 
     <developers>
         <developer>
-            <id>bonitasoft</id>
-            <name>Bonitasoft</name>
+            <id>kireibpm</id>
+            <name>KireiBPM</name>
             <email>rd.user@bonitasoft.com</email>
-            <organization>Bonitasoft</organization>
-            <organizationUrl>https://www.bonitasoft.com</organizationUrl>
+            <organization>KireiBPM</organization>
+            <organizationUrl>https://github.com/kireibpm</organizationUrl>
         </developer>
     </developers>
 
@@ -224,7 +224,7 @@
                     <version>${frontend-maven-plugin.version}</version>
                     <configuration>
                         <installDirectory>${session.executionRootDirectory}</installDirectory>
-                        <nodeVersion>v14.15.1</nodeVersion>
+                        <nodeVersion>v18.20.4</nodeVersion>
                         <yarnVersion>v1.22.5 </yarnVersion>
                     </configuration>
                 </plugin>
@@ -338,9 +338,9 @@
     </build>
 
     <scm>
-        <developerConnection>scm:git:git@github.com:bonitasoFft/bonita-ui-designer.git</developerConnection>
-        <connection>scm:git:git@github.com:bonitasoft/bonita-ui-designer.git</connection>
-        <url>https://github.com/bonitasoft/bonita-ui-designer</url>
+        <developerConnection>scm:git:git@github.com:kireibpm/kireibpm-ui-designer.git</developerConnection>
+        <connection>scm:git:git@github.com:kireibpm/kireibpm-ui-designer.git</connection>
+        <url>https://github.com/kireibpm/kireibpm-ui-designer</url>
         <tag>HEAD</tag>
     </scm>
 

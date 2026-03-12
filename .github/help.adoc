@@ -33,7 +33,7 @@ To do a release, run *Release* action. You need to enter all parameters (You can
 
 === How to add/update the release note ?
 
-Go on https://github.com/bonitasoft/bonita-ui-designer-internal/releases/tag/YOUR_TAG_NAME and edit the release note:
+Go on https://github.com/kireibpm/kireibpm-ui-designer/releases/tag/YOUR_TAG_NAME and edit the release note:
 * Select the latest tag before the releases actually with `Previous tag field`
 * Click on `Generate release notes` button
 * On the bottom of the page, click on `Update release`

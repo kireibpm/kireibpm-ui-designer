@@ -8,7 +8,7 @@ Checkout branch or tag on which list dependencies
 
 Run
 
-    ./mvnw package -Pdependencies -DbonitaMinorVersion=7.x
+    ./mvnw package -Pdependencies -DbonitaMinorVersion=2024.2
 
 This command allow you to generate reports for maven dependencies and for npm dependencies on each module.
 
@@ -18,7 +18,7 @@ Move dependency report in one folder, to do this run:
 
     ./infrastructure/dependencies/moveDependenciesReportsFiles.sh
 
-At this step, you get a folder name *bonita-ui-designer-dependencies* at the root of this project.
+At this step, you get a folder named *kireibpm-ui-designer-dependencies* at the root of this project.
 
 == Summarize dependencies in AsciiDoc file
 
@@ -26,8 +26,8 @@ Enter this following command line:
 
 [source,shell]
 ----
- ./mvnw initialize -Pdependencies -DbonitaMinorVersion=7.12
+ ./mvnw initialize -Pdependencies -DbonitaMinorVersion=2024.2
 ----
 
-👏👏 Congratulations you get your dependencies report ./backend/webapp/target/bonita-ui-designer-dependencies-7.x.adoc
+👏👏 Congratulations you get your dependencies report ./backend/webapp/target/kireibpm-ui-designer-dependencies.adoc
 

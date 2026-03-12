@@ -22,39 +22,48 @@ jobs:
         with:
           ref: ${{ github.ref }}
 
-      - name: Set environment variables
-        run: echo "BRANCH=${GITHUB_BASE_REF:-${GITHUB_REF#refs/heads/}}" >> $GITHUB_ENV
-
-      - name: Extract Project version
-        id: project
-        run: echo "VERSION=$(grep -Po -m1 '(?<=<version>).*(?=</version>)' pom.xml)" >> $GITHUB_ENV
+      - name: Resolve workflow context
+        id: context
+        shell: bash
+        run: |
+          branch="${GITHUB_BASE_REF:-${GITHUB_REF#refs/heads/}}"
+          version="$(grep -Po -m1 '(?<=<version>).*(?=</version>)' pom.xml)"
+          if [[ "$(printf '%s\n' "${VERSION_THRESHOLD}" "${version}" | sort -V | tail -n1)" == "${version}" ]]; then
+            should_report=true
+          else
+            should_report=false
+          fi
+          echo "branch=${branch}" >> "$GITHUB_OUTPUT"
+          echo "version=${version}" >> "$GITHUB_OUTPUT"
+          echo "should_report=${should_report}" >> "$GITHUB_OUTPUT"
 
       - name: Get changed files
-        if: ${{ contains(env.VERSION, env.VERSION_THRESHOLD) }}
+        if: ${{ steps.context.outputs.should_report == 'true' }}
         id: changed-files
         uses: tj-actions/changed-files@v42
         with:
           json: "true"
 
       - name: List all changed files
-        if: ${{ contains(env.VERSION, env.VERSION_THRESHOLD) }}
+        if: ${{ steps.context.outputs.should_report == 'true' }}
         run: echo '${{ toJSON(steps.changed-files.outputs.all_changed_files) }}'
 
       - name: Checkout artifact-builder
         uses: actions/checkout@v4
-        if: ${{ contains(env.VERSION, env.VERSION_THRESHOLD) }}
+        if: ${{ steps.context.outputs.should_report == 'true' }}
         with:
           repository: kireibpm/kireibpm-ui-designer-artifact-builder
-          ref: ${{ env.BRANCH }}
-          token: ${{ secrets.API_TOKEN_GITHUB }}
+          ref: ${{ steps.context.outputs.branch }}
+          token: ${{ secrets['API_TOKEN_GITHUB'] }}
           path: ./kireibpm-ui-designer-artifact-builder
 
       - name: Create Pull request
-        if: ${{ contains(env.VERSION, env.VERSION_THRESHOLD) }}
+        if: ${{ steps.context.outputs.should_report == 'true' }}
         id: createPr
         env:
-          GH_TOKEN: ${{ secrets.API_TOKEN_GITHUB }}
-          prTitle: "WIP: report modifications coming from ${{ github.repository }}#${{ env.BRANCH }}"
+          GH_TOKEN: ${{ secrets['API_TOKEN_GITHUB'] }}
+          prBase: ${{ steps.context.outputs.branch }}
+          prTitle: "WIP: report modifications coming from ${{ github.repository }}#${{ steps.context.outputs.branch }}"
           prBody: "Please manually report the modifications in Bonita runtime module **ui-designer-artifact-builder** using this pull request (update title and body).\n  https://github.com/kireibpm/kireibpm-ui-designer/commit/${{  github.sha  }}\n"
         run: |
           cd ./kireibpm-ui-designer-artifact-builder
@@ -65,18 +74,4 @@ jobs:
           # make an empty commit to be able to create a pull request 
           git commit --allow-empty -m 'Dummy Commit. Not to be merged'
           git push --set-upstream origin merge/merge_commit_${{ github.sha }}
-          echo "pr-link=$(gh pr create -B "${{ env.BRANCH }}"  -b "${{ env.prBody }}" -t "${{ env.prTitle }}" -l "Do not merge" -l "Changes from kireibpm-ui-designer")" >> $GITHUB_OUTPUT
-
-      - name: Send message to Slack channel
-        uses: kireibpm/actions/packages/notify-slack@v2
-        if: ${{ contains(env.VERSION, env.VERSION_THRESHOLD) }}
-        with:
-          CHANNEL_ID: ${{ secrets.SLACK_UID_CHANNEL_ID }}
-          MESSAGE: |
-            :fire: A merge happened in *${{ env.BRANCH }}* branch in *${{ github.repository }}*.
-            Please manually report the modifications in Artifact Builder module *kireibpm-ui-designer-artifact-builder*.
-            ${{ steps.createPr.outputs.pr-link}}
-
-            - Add a :fire_extinguisher: if you take the action to report the modifications (only one person is required)
-            - Add a :sweat_drops: when it’s done (and eventually a :party_parrot:)
-          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          echo "pr-link=$(gh pr create -B "${prBase}" -b "${prBody}" -t "${prTitle}" -l "Do not merge" -l "Changes from kireibpm-ui-designer")" >> "$GITHUB_OUTPUT"

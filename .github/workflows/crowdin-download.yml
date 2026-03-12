@@ -35,8 +35,9 @@ jobs:
           ref: ${{ matrix.branch }}
           fetch-depth: '1'
       - name: Set Crowdin branch name
+        id: crowdin_branch
         run: |
-          echo "crowdinBranch=$(echo ${{ matrix.branch }} | tr / -)" >> $GITHUB_ENV
+          echo "value=$(echo ${{ matrix.branch }} | tr / -)" >> "$GITHUB_OUTPUT"
       # Crowdin download
       - name: Run Crowdin download
         uses: crowdin/github-action@v1
@@ -44,7 +45,7 @@ jobs:
           upload_translations: false
           upload_sources: false
           download_translations: true
-          crowdin_branch_name: ${{ env.crowdinBranch }}
+          crowdin_branch_name: ${{ steps.crowdin_branch.outputs.value }}
           download_translations_args: '--all'
           create_pull_request: false
           push_translations: false
@@ -63,10 +64,11 @@ jobs:
         run: |
           find . -name "lang-template-*.po" -type f -exec sed -i '/^#/d' {} \;
       - name: Count modified lines
+        id: modified_lines
         run: |
-          echo "modifiedlines=$(git diff --word-diff --unified=0 | grep -Ev "^diff --git|^index|^\+\+\+|^---|^@@|PO-Revision-Date" | wc -l)" >> $GITHUB_ENV
+          echo "value=$(git diff --word-diff --unified=0 | grep -Ev "^diff --git|^index|^\+\+\+|^---|^@@|PO-Revision-Date" | wc -l)" >> "$GITHUB_OUTPUT"
       - name: Create Pull Request
-        if: env.modifiedlines > 0
+        if: ${{ steps.modified_lines.outputs.value != '0' }}
         uses: peter-evans/create-pull-request@v6
         id: create-pr
         with:
@@ -77,10 +79,3 @@ jobs:
           body: |
             Latest translations made in [Crowdin](https://crowdin.com/project/bonita)
 
-      - name: Send message to Slack channel
-        if: ${{ failure() }}
-        uses: bonitasoft/actions/packages/notify-slack@v2.2.0
-        with:
-          CHANNEL_ID: ${{ secrets.SLACK_UID_CHANNEL_ID }}
-          MESSAGE: ":x: Download ${{ matrix.branch }} crowdin translation failed in UI-Designer."
-          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}

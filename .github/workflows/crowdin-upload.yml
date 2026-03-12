@@ -6,7 +6,6 @@ on:
     - cron: '0 3 * * *'
 
   workflow_dispatch:
-    inputs:
 
 jobs:
   list-branches:
@@ -49,13 +48,14 @@ jobs:
           mkdir -p infrastructure/crowdin/build
           cat `find . -name '*.pot' -print` | msguniq -s > infrastructure/crowdin/build/lang-template.pot
       - name: Set Crowdin branch name
+        id: crowdin_branch
         run: |
-          echo "crowdinBranch=$(echo ${{ matrix.branch }} | tr / -)" >> $GITHUB_ENV
+          echo "value=$(echo ${{ matrix.branch }} | tr / -)" >> "$GITHUB_OUTPUT"
       - name: crowdin action
         uses: crowdin/github-action@v1
         with:
           upload_sources: true
-          crowdin_branch_name: ${{ env.crowdinBranch }}
+          crowdin_branch_name: ${{ steps.crowdin_branch.outputs.value }}
           upload_translations: false
           download_translations: false
           dryrun_action: false
@@ -63,31 +63,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
           CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_API_KEY_V2 }}
-      - name: Send message to Slack channel
-        if: ${{ failure() }}
-        uses: slackapi/slack-github-action@v1.25.0
-        with:
-          channel-id: ${{ secrets.SLACK_UID_CHANNEL_ID }}
-          payload: |
-            {
-              "blocks": [
-                  {
-                      "type": "section",
-                      "text": {
-                          "type": "mrkdwn",
-                          "text": ":x: Upload ${{ matrix.branch }} crowdin key failed in UI-Designer."
-                      }
-                  },
-                  {
-                      "type": "section",
-                      "text": {
-                          "type": "mrkdwn",
-                          "text": "More details about the error <https://github.com/${{github.repository}}/actions/runs/${{github.run_id}}?check_suite_focus=true| here>"
-                      }
-                  }
-              ]
-            }
-        env:
-          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
-
 

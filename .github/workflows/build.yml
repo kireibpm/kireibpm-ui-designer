@@ -33,10 +33,3 @@ jobs:
       - name: Build and tests
         run: ./mvnw -B clean verify -Pe2e,integration-test
 
-      - name: Send message to Slack channel
-        if: ${{ failure() && (github.ref == 'refs/heads/dev' || github.ref == 'refs/heads/master') }}
-        uses: bonitasoft/notify-slack-action@v1
-        with:
-          keeper-secret-config: ${{ secrets.KSM_CONFIG }}
-          channel-id: ${{ vars.UID_SLACK_CHANNEL_ID }}
-          message: ":x: Build on branch ${{github.ref}} failed in UI-Designer."
