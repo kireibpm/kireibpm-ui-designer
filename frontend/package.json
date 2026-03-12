@@ -26,7 +26,7 @@
     "angular-ui-ace": "0.2.3",
     "angular-ui-router": "0.3.2",
     "angular-ui-validate": "angular-ui/ui-validate#1.2.2",
-    "bonita-js-components": "npm:@kireibpm/js-components@1.0.3",
+    "@kireibpm/js-components": "1.0.3",
     "bootstrap": "twbs/bootstrap#3.4.1",
     "font-awesome": "FortAwesome/Font-Awesome#4.7.0",
     "gulp-eslint": "^6.0.0",

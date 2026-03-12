@@ -75,7 +75,7 @@ module.exports = function(config) {
       'node_modules/angular-gettext/dist/angular-gettext.min.js',
       'node_modules/moment/min/moment.min.js',
       'node_modules/angular-moment/angular-moment.min.js',
-      'node_modules/bonita-js-components/dist/bonita-lib-tpl.js',
+      'node_modules/@kireibpm/js-components/dist/bonita-lib-tpl.js',
       'node_modules/mousetrap/mousetrap.min.js',
       'node_modules/mousetrap/plugins/global-bind/mousetrap-global-bind.min.js',
       'node_modules/mousetrap/plugins/pause/mousetrap-pause.js',

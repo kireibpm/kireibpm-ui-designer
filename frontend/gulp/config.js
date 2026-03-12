@@ -17,7 +17,7 @@ const paths = {
     'node_modules/ace-builds/src-min-noconflict/ext-searchbox.js',
     'node_modules/angular-cookies/angular-cookies.min.js',
     'node_modules/ngUpload/ng-upload.min.js',
-    'node_modules/bonita-js-components/dist/bonita-lib-tpl.min.js',
+    'node_modules/@kireibpm/js-components/dist/bonita-lib-tpl.min.js',
     'node_modules/angular-gettext/dist/angular-gettext.min.js',
     'node_modules/stomp-websocket/lib/stomp.min.js',
     'node_modules/sockjs/sockjs.min.js',
