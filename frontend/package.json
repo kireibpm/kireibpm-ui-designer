@@ -7,7 +7,7 @@
     "npm": ">=2.0.0"
   },
   "dependencies": {
-    "@bonitasoft/query-selector": "^1.0.8",
+    "@kireibpm/query-selector": "^1.0.6",
     "ace-builds": "1.4.14",
     "angular": "1.8.2",
     "angular-animate": "1.8.2",
@@ -30,7 +30,7 @@
     "bootstrap": "twbs/bootstrap#3.4.1",
     "font-awesome": "FortAwesome/Font-Awesome#4.7.0",
     "gulp-eslint": "^6.0.0",
-    "identicon.js": "bonitasoft/identicon.js#1.0.0",
+    "identicon.js": "2.3.3",
     "jquery": "^3.0.0",
     "jsSHA": "Caligatio/jsSHA#~2.0.1",
     "less.js": "less/less.js#1.7.0",
@@ -40,7 +40,7 @@
     "ngUpload": "twilson63/ngUpload#0.5.16",
     "ngstorage": "gsklee/ngStorage#0.3.11",
     "sockjs": "myguidingstar/bower-sockjs#0.3.4",
-    "stomp-websocket": "bonitasoft/stomp-websocket#2.3.5"
+    "stomp-websocket": "2.3.4-next"
   },
   "devDependencies": {
     "@webcomponents/webcomponentsjs": "^2.2.7",

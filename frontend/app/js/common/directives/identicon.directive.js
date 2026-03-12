@@ -31,11 +31,25 @@
       });
 
       $scope.$watchGroup([() => this.name, () => this.size], () => {
+        const hash = $sha.hash(this.name || '');
+        const size = Number(this.size) || 40;
+        const backgroundColor = (angular.isArray(this.backgroundColor) && this.backgroundColor.length > 1) ? this.backgroundColor : [64, 72, 83];
+        const foregroundColor = (angular.isArray(this.foregroundColor) && this.foregroundColor.length > 1) ? this.foregroundColor : [255, 255, 255];
+
+        if ($window.Identicon.length >= 2) {
+          this.data = new $window.Identicon(hash, {
+            size,
+            background: backgroundColor,
+            foreground: foregroundColor,
+          }).toString();
+          return;
+        }
+
         this.data = new $window.Identicon({
-          'hash': $sha.hash(this.name || ''),
-          size: Number(this.size) || 40,
-          bg: (angular.isArray(this.backgroundColor) && this.backgroundColor.length > 1) ? this.backgroundColor : [64, 72, 83],
-          fg: (angular.isArray(this.foregroundColor) && this.foregroundColor.length > 1) ? this.foregroundColor : [255, 255, 255],
+          hash,
+          size,
+          bg: backgroundColor,
+          fg: foregroundColor,
         }).toString();
       });
     }
