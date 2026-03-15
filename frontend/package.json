@@ -1,7 +1,7 @@
 {
   "name": "page-builder",
   "version": "0.0.1",
-  "description": "Bonitasoft page builder",
+  "description": "KireiBPM page builder",
   "main": "index.js",
   "engine": {
     "npm": ">=2.0.0"
@@ -120,14 +120,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/bonitasoft/bonita-ui-designer.git"
+    "url": "https://github.com/kireibpm/kireibpm-ui-designer.git"
   },
   "author": "",
   "license": "GPL-2.0",
   "bugs": {
-    "url": "https://github.com/bonitasoft/bonita-ui-designer/issues"
+    "url": "https://github.com/kireibpm/kireibpm-ui-designer/issues"
   },
-  "homepage": "https://github.com/bonitasoft/bonita-ui-designer",
+  "homepage": "https://github.com/kireibpm/kireibpm-ui-designer",
   "babel": {
     "presets": [
       "bonita"
