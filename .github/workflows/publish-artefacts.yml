@@ -55,7 +55,7 @@ jobs:
             else
                 echo "test=${{ github.event.inputs.createPR }}" >> $GITHUB_OUTPUT
             fi
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: ${{ steps.version.outputs.test }}
       
@@ -117,7 +117,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: Repository Dispatch
-        uses: peter-evans/repository-dispatch@v3
+        uses: peter-evans/repository-dispatch@v4
         if: ${{ needs.publishBinaries.outputs.createPR }}
         with:
           token: ${{ secrets.GH_PERSONNAL_ACCES_TOKEN }}

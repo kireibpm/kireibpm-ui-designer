@@ -39,7 +39,7 @@ jobs:
               echo "port=50000" >> $GITHUB_OUTPUT
           fi
       - name: Setup checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: ${{ steps.init.outputs.baseBranch }}
       - name: Setup Java
