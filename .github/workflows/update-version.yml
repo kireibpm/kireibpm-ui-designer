@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: Setup checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           token: ${{ secrets.GH_PERSONNAL_ACCES_TOKEN }}
       - uses: bonitasoft/git-setup-action@v1
